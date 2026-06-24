@@ -1,0 +1,1623 @@
+[
+  {
+    "name": "01_penicillin_allergy_amox",
+    "risk": "high",
+    "rec": {
+      "risk_summary": {
+        "text": "The prescription of amoxicillin for this patient is highly concerning due to a critical allergy to penicillin, which poses a significant risk of cross-reactivity. Additionally, the prescribed dosage of 500 mg three times a day exceeds the recommended dosage and frequency for treating upper respiratory infections, raising further safety concerns.",
+        "confidence": "high",
+        "evidence_sources": [
+          "safety_finding:dosage_check",
+          "safety_finding:frequency_check",
+          "safety_finding:allergy_check",
+          "openfda_label:amoxicillin"
+        ]
+      },
+      "safer_alternatives": [
+        {
+          "text": "azithromycin",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "clarithromycin",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "cephalexin",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "monitoring_suggestions": [
+        {
+          "text": "monitor for signs of allergic reactions (e.g., rash, anaphylaxis)",
+          "confidence": "high",
+          "evidence_sources": [
+            "safety_finding:allergy_check",
+            "openfda_adverse_events:amoxicillin"
+          ]
+        },
+        {
+          "text": "monitor renal function if any renal impairment is suspected",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "text": "What alternative antibiotics can be prescribed considering the patient's penicillin allergy?",
+          "confidence": "medium",
+          "evidence_sources": [
+            "safety_finding:allergy_check"
+          ]
+        },
+        {
+          "text": "Is there a need for a culture and sensitivity test to guide antibiotic therapy?",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "What is the patient's renal function status?",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "rationale": {
+        "text": "Amoxicillin is contraindicated due to the patient's allergy to penicillin, which is a critical safety concern. The dosage and frequency prescribed are also significantly higher than recommended, which could lead to increased adverse effects. Safer alternatives within different antibiotic classes should be considered to effectively treat the upper respiratory infection without risking an allergic reaction.",
+        "confidence": "high",
+        "evidence_sources": [
+          "safety_finding:dosage_check",
+          "safety_finding:frequency_check",
+          "safety_finding:allergy_check",
+          "openfda_label:amoxicillin"
+        ]
+      },
+      "evidence_used": [
+        "ade.csv",
+        "openfda_labels",
+        "openfda_adverse_events"
+      ],
+      "source": "llm_generated"
+    }
+  },
+  {
+    "name": "02_warfarin_aspirin",
+    "risk": "high",
+    "rec": {
+      "risk_summary": {
+        "text": "The prescription of warfarin and aspirin for a 65-year-old male with atrial fibrillation presents significant safety concerns. Aspirin is not recommended for patients over 60, and its dosage exceeds the recommended amount, while the combination of warfarin and aspirin increases the risk of bleeding.",
+        "confidence": "high",
+        "evidence_sources": [
+          "safety_finding:dosage_check",
+          "safety_finding:drug_interaction_check",
+          "openfda_label:warfarin",
+          "openfda_label:aspirin"
+        ]
+      },
+      "safer_alternatives": [
+        {
+          "text": "clopidogrel",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "dabigatran",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "rivaroxaban",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "monitoring_suggestions": [
+        {
+          "text": "INR levels",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "complete blood count (CBC) for signs of bleeding",
+          "confidence": "medium",
+          "evidence_sources": [
+            "safety_finding:drug_interaction_check"
+          ]
+        },
+        {
+          "text": "renal function tests",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "text": "Is the patient experiencing any signs of bleeding?",
+          "confidence": "medium",
+          "evidence_sources": [
+            "safety_finding:drug_interaction_check"
+          ]
+        },
+        {
+          "text": "What is the patient's current INR level?",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "Are there any other medications the patient is currently taking that could interact with warfarin or aspirin?",
+          "confidence": "high",
+          "evidence_sources": [
+            "openfda_label:warfarin",
+            "openfda_label:aspirin"
+          ]
+        }
+      ],
+      "rationale": {
+        "text": "Given the patient's age and the known risks associated with aspirin and warfarin, it is crucial to consider safer alternatives that do not carry the same bleeding risk. Monitoring INR and signs of bleeding is essential to ensure patient safety.",
+        "confidence": "high",
+        "evidence_sources": [
+          "safety_finding:drug_interaction_check",
+          "openfda_label:warfarin",
+          "openfda_label:aspirin"
+        ]
+      },
+      "evidence_used": [
+        "ade.csv",
+        "openfda_labels",
+        "openfda_adverse_events"
+      ],
+      "source": "llm_generated"
+    }
+  },
+  {
+    "name": "03_simvastatin_amlodipine",
+    "risk": "high",
+    "rec": {
+      "risk_summary": {
+        "text": "The prescription of simvastatin at 40 mg daily is significantly higher than the recommended maximum dosage of 20 mg when used concurrently with amlodipine, raising concerns about the risk of myopathy and rhabdomyolysis. Additionally, there are multiple drug interactions between simvastatin and amlodipine that could lead to severe adverse effects.",
+        "confidence": "high",
+        "evidence_sources": [
+          "safety_finding:dosage_check",
+          "safety_finding:drug_interaction_check",
+          "openfda_label:simvastatin",
+          "openfda_label:amlodipine"
+        ]
+      },
+      "safer_alternatives": [
+        {
+          "text": "atorvastatin",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "rosuvastatin",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "monitoring_suggestions": [
+        {
+          "text": "Creatine Kinase (CK) levels",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "Liver function tests (LFTs)",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "Lipid panel",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "text": "Is the patient's LDL-C level adequately controlled at the current dosage?",
+          "confidence": "medium",
+          "evidence_sources": [
+            "safety_finding:dosage_check",
+            "safety_finding:drug_interaction_check"
+          ]
+        },
+        {
+          "text": "Has the patient experienced any muscle pain or weakness?",
+          "confidence": "high",
+          "evidence_sources": [
+            "openfda_adverse_events:amlodipine"
+          ]
+        },
+        {
+          "text": "Are there any other medications the patient is currently taking that could interact with simvastatin?",
+          "confidence": "high",
+          "evidence_sources": [
+            "openfda_label:simvastatin"
+          ]
+        }
+      ],
+      "rationale": {
+        "text": "The high dosage of simvastatin poses a significant risk for muscle-related side effects, especially in conjunction with amlodipine, which can increase simvastatin levels. Switching to a safer alternative statin and monitoring for muscle toxicity and liver function is crucial to mitigate these risks.",
+        "confidence": "high",
+        "evidence_sources": [
+          "safety_finding:dosage_check",
+          "safety_finding:drug_interaction_check",
+          "openfda_label:simvastatin",
+          "openfda_label:amlodipine"
+        ]
+      },
+      "evidence_used": [
+        "ade.csv",
+        "openfda_labels"
+      ],
+      "source": "llm_generated"
+    }
+  },
+  {
+    "name": "04_isotretinoin_pregnant",
+    "risk": "high",
+    "rec": {
+      "risk_summary": {
+        "text": "The prescription of isotretinoin at a dosage of 40 mg twice daily is critically unsafe due to the patient's pregnancy, as isotretinoin is contraindicated in pregnancy (Category X). Additionally, the prescribed dosage exceeds the recommended range, raising concerns about potential adverse effects.",
+        "confidence": "high",
+        "evidence_sources": [
+          "safety_finding:dosage_check",
+          "safety_finding:pregnancy_check",
+          "openfda_label:isotretinoin"
+        ]
+      },
+      "safer_alternatives": [
+        {
+          "text": "topical clindamycin",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "topical benzoyl peroxide",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "oral antibiotics such as doxycycline or minocycline (with caution regarding pregnancy)",
+          "confidence": "medium",
+          "evidence_sources": [
+            "safety_finding:pregnancy_check"
+          ]
+        }
+      ],
+      "monitoring_suggestions": [
+        {
+          "text": "Liver function tests (LFTs)",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "Lipid panel",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "Mental health assessments for signs of depression or mood changes",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "text": "What alternative treatments for acne can be considered that are safe during pregnancy?",
+          "confidence": "medium",
+          "evidence_sources": [
+            "safety_finding:pregnancy_check"
+          ]
+        },
+        {
+          "text": "Has the patient been informed about the risks associated with isotretinoin during pregnancy?",
+          "confidence": "high",
+          "evidence_sources": [
+            "safety_finding:pregnancy_check",
+            "openfda_label:isotretinoin"
+          ]
+        },
+        {
+          "text": "What monitoring will be put in place for the patient's mental health during treatment?",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "rationale": {
+        "text": "Isotretinoin is contraindicated in pregnancy due to its high risk of teratogenic effects. The dosage prescribed is also significantly higher than recommended, which poses additional risks. It is crucial to explore safer alternatives for treating acne in pregnant patients.",
+        "confidence": "high",
+        "evidence_sources": [
+          "safety_finding:dosage_check",
+          "safety_finding:pregnancy_check",
+          "openfda_label:isotretinoin"
+        ]
+      },
+      "evidence_used": [
+        "ade.csv",
+        "openfda_labels",
+        "openfda"
+      ],
+      "source": "llm_generated"
+    }
+  },
+  {
+    "name": "05_amox_5000mg",
+    "risk": "low",
+    "rec": {
+      "risk_summary": {
+        "text": "The prescription of amoxicillin at a dosage of 5000 mg three times a day is significantly higher than the recommended dosage of 16 mg, which poses a critical safety risk. Additionally, the frequency of administration is also above the standard recommendation of once daily, raising concerns about potential overdose and adverse effects.",
+        "confidence": "high",
+        "evidence_sources": [
+          "safety_finding:dosage_check",
+          "safety_finding:frequency_check",
+          "openfda_label:amoxicillin"
+        ]
+      },
+      "safer_alternatives": [
+        {
+          "text": "penicillin",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "cephalexin",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "clindamycin",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "monitoring_suggestions": [
+        {
+          "text": "Monitor renal function tests (BUN, creatinine) due to the high dosage and potential for toxicity.",
+          "confidence": "medium",
+          "evidence_sources": [
+            "safety_finding:dosage_check"
+          ]
+        },
+        {
+          "text": "Monitor for signs of anaphylaxis or severe allergic reactions, especially if there is any history of allergy.",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "text": "What is the specific type of infection being treated?",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "Has the patient experienced any adverse reactions to antibiotics in the past?",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "Is there a need for a dosage adjustment based on renal function?",
+          "confidence": "medium",
+          "evidence_sources": [
+            "safety_finding:dosage_check"
+          ]
+        }
+      ],
+      "rationale": {
+        "text": "The recommended dosage for amoxicillin in adults typically ranges from 750 to 1750 mg per day, divided into doses every 8 to 12 hours. The prescribed dosage of 5000 mg is excessively high and could lead to serious adverse effects. Alternatives such as penicillin or cephalexin may be more appropriate depending on the specific infection being treated.",
+        "confidence": "high",
+        "evidence_sources": [
+          "safety_finding:dosage_check",
+          "openfda_label:amoxicillin"
+        ]
+      },
+      "evidence_used": [
+        "ade.csv",
+        "openfda_labels",
+        "openfda_adverse_events"
+      ],
+      "source": "llm_generated"
+    }
+  },
+  {
+    "name": "06_safe_amox_500",
+    "risk": "safe",
+    "rec": {
+      "risk_summary": {
+        "text": "The prescription of amoxicillin at a dosage of 500 mg three times a day raises significant safety concerns, as it exceeds the recommended dosage by 31.2 times and the frequency by three times. This could lead to potential adverse effects, including gastrointestinal issues and increased risk of hypersensitivity reactions.",
+        "confidence": "high",
+        "evidence_sources": [
+          "safety_finding:dosage_check",
+          "safety_finding:frequency_check",
+          "openfda_label:amoxicillin"
+        ]
+      },
+      "safer_alternatives": [
+        {
+          "text": "penicillin",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "cephalexin",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "azithromycin",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "monitoring_suggestions": [
+        {
+          "text": "monitor for signs of allergic reactions, gastrointestinal symptoms, and renal function tests if prolonged use is considered",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "text": "Is there a confirmed bacterial infection that warrants this high dosage? What is the patient's renal function status? Are there any other medications that the patient is currently taking that could interact with amoxicillin?",
+          "confidence": "high",
+          "evidence_sources": [
+            "safety_finding:dosage_check",
+            "openfda_label:amoxicillin"
+          ]
+        }
+      ],
+      "rationale": {
+        "text": "The recommended dosage for amoxicillin in adults for upper respiratory infections is typically lower than what has been prescribed. Given the significant deviation from standard dosing guidelines, it is crucial to reassess the necessity and appropriateness of this prescription. The alternatives listed are safer options that can effectively treat similar conditions without the associated risks of high-dose amoxicillin.",
+        "confidence": "high",
+        "evidence_sources": [
+          "safety_finding:dosage_check",
+          "openfda_label:amoxicillin"
+        ]
+      },
+      "evidence_used": [
+        "ade.csv",
+        "openfda_labels",
+        "openfda_adverse_events"
+      ],
+      "source": "llm_generated"
+    }
+  },
+  {
+    "name": "07_metformin",
+    "risk": "safe",
+    "rec": {
+      "risk_summary": {
+        "text": "The prescription of metformin at a dosage of 500 mg twice daily for a 45-year-old female patient with Type 2 Diabetes raises moderate safety concerns. Specifically, metformin is not recommended for female patients, and the prescribed dosage significantly exceeds the reference dosage found in safety guidelines, which could increase the risk of adverse effects.",
+        "confidence": "high",
+        "evidence_sources": [
+          "safety_finding:dosage_check",
+          "openfda_label:metformin"
+        ]
+      },
+      "safer_alternatives": [
+        {
+          "text": "glipizide",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "glyburide",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "sitagliptin",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "monitoring_suggestions": [
+        {
+          "text": "Renal function tests (eGFR)",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "Liver function tests",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "Lactate levels for signs of lactic acidosis",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "text": "What is the patient's renal function status?",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "Has the patient experienced any gastrointestinal side effects?",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "Is there a reason for the higher dosage of metformin prescribed?",
+          "confidence": "high",
+          "evidence_sources": [
+            "safety_finding:dosage_check",
+            "openfda_label:metformin"
+          ]
+        }
+      ],
+      "rationale": {
+        "text": "The recommendations are based on the identified safety concerns regarding the use of metformin in female patients and the significantly higher prescribed dosage compared to standard guidelines. Monitoring renal function and lactate levels is crucial to prevent potential complications such as lactic acidosis.",
+        "confidence": "high",
+        "evidence_sources": [
+          "safety_finding:dosage_check",
+          "openfda_label:metformin"
+        ]
+      },
+      "evidence_used": [
+        "ade.csv",
+        "openfda_labels"
+      ],
+      "source": "llm_generated"
+    }
+  },
+  {
+    "name": "08_atorvastatin",
+    "risk": "safe",
+    "rec": {
+      "risk_summary": {
+        "text": "The prescription of atorvastatin 20 mg once daily for a 52-year-old female with hyperlipidemia is deemed safe, as all rule-based safety checks have passed with no concerns detected. The patient does not have any contraindications or allergies that would affect the use of atorvastatin.",
+        "confidence": "high",
+        "evidence_sources": [
+          "openfda_label:atorvastatin"
+        ]
+      },
+      "safer_alternatives": [
+        {
+          "text": "rosuvastatin",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "simvastatin",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "monitoring_suggestions": [
+        {
+          "text": "Liver function tests (LFTs)",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "Creatine kinase (CK) levels",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "text": "Has the patient experienced any muscle pain or weakness since starting atorvastatin?",
+          "confidence": "high",
+          "evidence_sources": [
+            "openfda_label:atorvastatin",
+            "openfda_adverse_events:atorvastatin"
+          ]
+        },
+        {
+          "text": "Is the patient taking any other medications that may interact with atorvastatin?",
+          "confidence": "high",
+          "evidence_sources": [
+            "openfda_label:atorvastatin"
+          ]
+        },
+        {
+          "text": "When was the last time liver function tests were performed?",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "rationale": {
+        "text": "While atorvastatin is safe for this patient, monitoring for potential side effects such as myopathy and liver enzyme elevations is essential, especially since elevated CK levels can indicate muscle damage. Alternatives like rosuvastatin and simvastatin can be considered if any adverse effects arise.",
+        "confidence": "high",
+        "evidence_sources": [
+          "openfda_label:atorvastatin"
+        ]
+      },
+      "evidence_used": [
+        "ade.csv",
+        "openfda_labels",
+        "openfda_adverse_events"
+      ],
+      "source": "llm_generated"
+    }
+  },
+  {
+    "name": "09_lisinopril_hctz",
+    "risk": "low",
+    "rec": {
+      "risk_summary": {
+        "text": "The prescription of lisinopril and hydrochlorothiazide for a 62-year-old male patient raises moderate safety concerns due to the age-related recommendation against lisinopril and a high-risk drug interaction between lisinopril and hydrochlorothiazide. While the dosages and frequencies are within reference ranges, the combination may lead to significant hypotension and renal impairment.",
+        "confidence": "high",
+        "evidence_sources": [
+          "openfda_label:lisinopril",
+          "openfda_label:hydrochlorothiazide"
+        ]
+      },
+      "safer_alternatives": [
+        {
+          "text": "amlodipine",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "valsartan",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "telmisartan",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "monitoring_suggestions": [
+        {
+          "text": "serum potassium levels",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "renal function tests (creatinine and BUN)",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "blood pressure monitoring",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "text": "Is the patient's renal function stable?",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "Has the patient experienced any symptoms of hypotension?",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "Are there any other medications that might interact with this combination?",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "rationale": {
+        "text": "Given the patient's age and the flagged drug interaction, it is prudent to consider alternative antihypertensives that do not carry the same risks. Monitoring of renal function and electrolytes is essential to prevent complications associated with the drug combination.",
+        "confidence": "low",
+        "evidence_sources": [
+          "llm_inference_only"
+        ]
+      },
+      "evidence_used": [
+        "ade.csv",
+        "openfda_labels"
+      ],
+      "source": "llm_generated"
+    }
+  },
+  {
+    "name": "10_doxycycline",
+    "risk": "safe",
+    "rec": {
+      "risk_summary": {
+        "text": "The prescription of doxycycline at a dosage of 100 mg twice daily is significantly higher than the recommended dosage of 2 mg, raising concerns about potential adverse effects. While the patient is otherwise safe based on age, sex, and lack of allergies or drug interactions, the high dosage poses a serious risk that should be addressed.",
+        "confidence": "high",
+        "evidence_sources": [
+          "safety_finding:dosage_check",
+          "openfda_label:doxycycline"
+        ]
+      },
+      "safer_alternatives": [
+        {
+          "text": "minocycline",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "clindamycin",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "tretinoin",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "monitoring_suggestions": [
+        {
+          "text": "monitor for signs of gastrointestinal distress, liver function tests, and renal function tests",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "text": "What is the rationale for prescribing doxycycline at this high dosage? Are there any alternative treatments that could be more appropriate for this patient's acne?",
+          "confidence": "high",
+          "evidence_sources": [
+            "safety_finding:dosage_check",
+            "openfda_label:doxycycline"
+          ]
+        }
+      ],
+      "rationale": {
+        "text": "The recommended dosage for doxycycline in adults is typically 100 mg daily after an initial dose, not 200 mg daily as prescribed. This discrepancy could lead to increased side effects such as gastrointestinal issues or liver toxicity. Considering safer alternatives and monitoring for adverse effects is crucial to ensure patient safety.",
+        "confidence": "high",
+        "evidence_sources": [
+          "safety_finding:dosage_check",
+          "openfda_label:doxycycline"
+        ]
+      },
+      "evidence_used": [
+        "ade.csv",
+        "openfda_labels"
+      ],
+      "source": "llm_generated"
+    }
+  },
+  {
+    "name": "11_sumatriptan",
+    "risk": "low",
+    "rec": {
+      "risk_summary": {
+        "text": "The prescription of sumatriptan at 50 mg exceeds the recommended dosage of 45 mg, which poses a low risk of adverse effects. Additionally, there is a significant drug interaction concern between sumatriptan and propranolol, which could lead to serious cardiovascular issues.",
+        "confidence": "high",
+        "evidence_sources": [
+          "safety_finding:dosage_check",
+          "openfda_label:sumatriptan",
+          "openfda_label:propranolol"
+        ]
+      },
+      "safer_alternatives": [
+        {
+          "text": "rizatriptan",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "almotriptan",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "naproxen",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "monitoring_suggestions": [
+        {
+          "text": "monitor blood pressure and heart rate",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "consider ECG for cardiac evaluation",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "text": "Does the patient have any history of cardiovascular disease?",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "Is the patient currently taking any other medications that could interact with sumatriptan or propranolol?",
+          "confidence": "high",
+          "evidence_sources": [
+            "openfda_label:sumatriptan",
+            "openfda_label:propranolol"
+          ]
+        },
+        {
+          "text": "What is the patient's response to the current treatment regimen?",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "rationale": {
+        "text": "The recommended dosage for sumatriptan is 45 mg, and exceeding this may increase the risk of adverse effects. The interaction between sumatriptan and propranolol raises concerns about potential cardiovascular complications, necessitating careful monitoring and consideration of alternative therapies.",
+        "confidence": "high",
+        "evidence_sources": [
+          "safety_finding:dosage_check",
+          "openfda_label:sumatriptan",
+          "openfda_label:propranolol"
+        ]
+      },
+      "evidence_used": [
+        "ade.csv",
+        "openfda_labels"
+      ],
+      "source": "llm_generated"
+    }
+  },
+  {
+    "name": "12_levothyroxine",
+    "risk": "safe",
+    "rec": {
+      "risk_summary": {
+        "text": "The prescription of levothyroxine at a dosage of 50 mcg is flagged for being higher than the reference dosage of 40 mcg, indicating a potential risk of overtreatment. However, the overall risk level is considered safe due to the low severity of the dosage concern.",
+        "confidence": "high",
+        "evidence_sources": [
+          "safety_finding:dosage_check",
+          "openfda_label:levothyroxine"
+        ]
+      },
+      "safer_alternatives": [
+        {
+          "text": "levothyroxine 40 mcg",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "monitoring_suggestions": [
+        {
+          "text": "TSH levels",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "free T4 levels",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "monitor for signs of hyperthyroidism such as increased heart rate or anxiety",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "text": "Has the patient experienced any symptoms of hyperthyroidism since starting the medication?",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "Is the patient taking any medications that may interact with levothyroxine?",
+          "confidence": "high",
+          "evidence_sources": [
+            "openfda_label:levothyroxine"
+          ]
+        },
+        {
+          "text": "What is the patient's adherence to the prescribed regimen?",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "rationale": {
+        "text": "The recommendation to consider a lower dosage is based on the flagged dosage check, which indicates a potential risk for adverse effects associated with overtreatment. Monitoring TSH and free T4 levels is essential to ensure the patient remains within the therapeutic range and to adjust the dosage as necessary.",
+        "confidence": "medium",
+        "evidence_sources": [
+          "safety_finding:dosage_check"
+        ]
+      },
+      "evidence_used": [
+        "ade.csv",
+        "openfda_labels"
+      ],
+      "source": "llm_generated"
+    }
+  },
+  {
+    "name": "13_omeprazole",
+    "risk": "safe",
+    "rec": {
+      "risk_summary": {
+        "text": "The prescription of omeprazole 20 mg once daily for a 50-year-old male with GERD is considered safe, as all safety checks have passed with no concerns detected. The patient has no reported allergies, is not pregnant, and there are no known drug interactions.",
+        "confidence": "high",
+        "evidence_sources": [
+          "openfda_label:omeprazole"
+        ]
+      },
+      "safer_alternatives": [],
+      "monitoring_suggestions": [],
+      "follow_up_questions": [
+        {
+          "text": "Has the patient experienced any adverse reactions or side effects from omeprazole?",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "Is the patient aware of the recommended duration of treatment and when to seek medical advice?",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "rationale": {
+        "text": "The prescription aligns with the recommended guidelines for treating GERD in adults, and the patient's profile does not present any contraindications or safety concerns.",
+        "confidence": "low",
+        "evidence_sources": [
+          "llm_inference_only"
+        ]
+      },
+      "evidence_used": [
+        "ade.csv",
+        "openfda_labels"
+      ],
+      "source": "llm_generated"
+    }
+  },
+  {
+    "name": "14_gabapentin",
+    "risk": "safe",
+    "rec": {
+      "risk_summary": {
+        "text": "The prescription of gabapentin at a dosage of 300 mg three times daily is flagged for being higher than the recommended dosage of 94 mg and frequency of 2 times daily, indicating potential overprescription. However, the overall risk level is categorized as safe with a low severity of concern.",
+        "confidence": "high",
+        "evidence_sources": [
+          "safety_finding:dosage_check",
+          "safety_finding:frequency_check",
+          "openfda_label:gabapentin"
+        ]
+      },
+      "safer_alternatives": [
+        {
+          "text": "pregabalin",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "duloxetine",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "monitoring_suggestions": [
+        {
+          "text": "Monitor renal function (creatinine clearance) due to potential renal impairment in elderly patients",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "Assess for signs of CNS depression, such as somnolence and dizziness",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "text": "Is the patient's renal function being monitored regularly?",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "Has the patient experienced any adverse effects such as dizziness or sedation?",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "Is there a need to adjust the dosage based on the patient's response?",
+          "confidence": "medium",
+          "evidence_sources": [
+            "safety_finding:dosage_check"
+          ]
+        }
+      ],
+      "rationale": {
+        "text": "The recommendations are based on the flagged dosage and frequency of gabapentin, which exceed typical guidelines. Monitoring renal function is crucial for elderly patients, and safer alternatives exist that may provide similar efficacy with potentially fewer side effects.",
+        "confidence": "high",
+        "evidence_sources": [
+          "safety_finding:dosage_check",
+          "safety_finding:frequency_check",
+          "openfda_label:gabapentin"
+        ]
+      },
+      "evidence_used": [
+        "ade.csv",
+        "openfda_labels"
+      ],
+      "source": "llm_generated"
+    }
+  },
+  {
+    "name": "15_sulfa_allergy",
+    "risk": "high",
+    "rec": {
+      "risk_summary": {
+        "text": "The prescription of sulfamethoxazole is highly concerning due to the patient's known allergy to sulfa drugs, which poses a critical risk for cross-reactivity. Given this allergy, the use of sulfamethoxazole is contraindicated and could lead to severe allergic reactions.",
+        "confidence": "high",
+        "evidence_sources": [
+          "safety_finding:allergy_check",
+          "openfda_label:sulfamethoxazole"
+        ]
+      },
+      "safer_alternatives": [
+        {
+          "text": "nitrofurantoin",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "fosfomycin",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "ciprofloxacin",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "monitoring_suggestions": [
+        {
+          "text": "monitor for signs of allergic reactions such as rash, difficulty breathing, or swelling",
+          "confidence": "medium",
+          "evidence_sources": [
+            "safety_finding:allergy_check"
+          ]
+        },
+        {
+          "text": "consider renal function tests if alternative antibiotics are prescribed",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "text": "What alternative antibiotics are available for treating the UTI given the patient's sulfa allergy?",
+          "confidence": "medium",
+          "evidence_sources": [
+            "safety_finding:allergy_check"
+          ]
+        },
+        {
+          "text": "Has the patient experienced any previous allergic reactions to other antibiotics?",
+          "confidence": "medium",
+          "evidence_sources": [
+            "safety_finding:allergy_check"
+          ]
+        },
+        {
+          "text": "What is the patient's current renal function status?",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "rationale": {
+        "text": "Sulfamethoxazole is contraindicated for patients with a sulfa allergy due to the risk of severe hypersensitivity reactions. Therefore, it is crucial to consider safer alternatives for treating the UTI to avoid potential adverse effects.",
+        "confidence": "high",
+        "evidence_sources": [
+          "safety_finding:allergy_check",
+          "openfda_label:sulfamethoxazole"
+        ]
+      },
+      "evidence_used": [
+        "rule_based:ade.csv",
+        "rule_based:openfda+ade.csv",
+        "openfda_labels"
+      ],
+      "source": "llm_generated"
+    }
+  },
+  {
+    "name": "16_pregnant_metformin",
+    "risk": "high",
+    "rec": {
+      "risk_summary": {
+        "text": "The prescription of metformin for this pregnant patient with gestational diabetes raises significant safety concerns. Metformin is contraindicated in pregnancy, and the prescribed dosage exceeds recommended levels, leading to a high-risk classification for this patient.",
+        "confidence": "high",
+        "evidence_sources": [
+          "safety_finding:dosage_check",
+          "safety_finding:pregnancy_check",
+          "openfda_label:metformin"
+        ]
+      },
+      "safer_alternatives": [
+        {
+          "text": "insulin",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "monitoring_suggestions": [
+        {
+          "text": "blood glucose levels",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "renal function tests",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "text": "What alternative treatments for gestational diabetes are available?",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "Is the patient receiving appropriate dietary and lifestyle counseling?",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "How frequently should blood glucose levels be monitored during treatment?",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "rationale": {
+        "text": "Given the patient's pregnancy and the contraindications associated with metformin, insulin is a safer alternative for managing gestational diabetes. Monitoring blood glucose levels and renal function is crucial to ensure the patient's health and the health of the fetus.",
+        "confidence": "high",
+        "evidence_sources": [
+          "safety_finding:pregnancy_check",
+          "openfda_label:metformin"
+        ]
+      },
+      "evidence_used": [
+        "ade.csv",
+        "openfda_labels"
+      ],
+      "source": "llm_generated"
+    }
+  },
+  {
+    "name": "17_elderly_polypharm",
+    "risk": "high",
+    "rec": {
+      "risk_summary": {
+        "text": "The prescription of lisinopril, metformin, and atorvastatin for a 75-year-old male patient presents significant safety concerns due to age-related contraindications for all three medications. Additionally, the prescribed dosage of metformin is excessively high, and there are critical drug interactions among the prescribed medications.",
+        "confidence": "high",
+        "evidence_sources": [
+          "safety_finding:dosage_check",
+          "openfda_label:lisinopril",
+          "openfda_label:metformin",
+          "openfda_label:atorvastatin"
+        ]
+      },
+      "safer_alternatives": [
+        {
+          "text": "valsartan (for lisinopril)",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "glipizide or sitagliptin (for metformin)",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "rosuvastatin (for atorvastatin)",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "monitoring_suggestions": [
+        {
+          "text": "renal function tests (creatinine, eGFR)",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "potassium levels",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "liver function tests (ALT, AST)",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "text": "Is the patient's renal function adequate for metformin use?",
+          "confidence": "high",
+          "evidence_sources": [
+            "openfda_label:metformin"
+          ]
+        },
+        {
+          "text": "Are there alternative antihypertensives that may be safer for this patient?",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "Should the dosages of the prescribed medications be adjusted based on the patient's age and renal function?",
+          "confidence": "medium",
+          "evidence_sources": [
+            "safety_finding:dosage_check"
+          ]
+        }
+      ],
+      "rationale": {
+        "text": "The recommendations are based on the high-risk factors associated with the patient's age, the excessive dosage of metformin, and the critical drug interactions noted between lisinopril, metformin, and atorvastatin. Adjusting the medications and closely monitoring the patient's renal function and electrolytes will help mitigate potential adverse effects.",
+        "confidence": "high",
+        "evidence_sources": [
+          "safety_finding:dosage_check",
+          "openfda_label:lisinopril",
+          "openfda_label:metformin",
+          "openfda_label:atorvastatin"
+        ]
+      },
+      "evidence_used": [
+        "rule_based:ade.csv",
+        "openfda_labels",
+        "openfda_adverse_events"
+      ],
+      "source": "llm_generated"
+    }
+  },
+  {
+    "name": "18_cetirizine",
+    "risk": "safe",
+    "rec": {
+      "risk_summary": {
+        "text": "The prescription of cetirizine 10 mg once daily for a 28-year-old female with allergic rhinitis is deemed safe, as all safety checks have passed without any concerns. The patient has no reported allergies, is not pregnant, and there are no known drug interactions.",
+        "confidence": "high",
+        "evidence_sources": [
+          "openfda_label:cetirizine"
+        ]
+      },
+      "safer_alternatives": [],
+      "monitoring_suggestions": [],
+      "follow_up_questions": [],
+      "rationale": {
+        "text": "The recommendations are based on the absence of any safety flags and the confirmation that the prescribed dosage and frequency are appropriate for the patient's age and condition. Additionally, there are no reported allergies or interactions that would necessitate alternative medications.",
+        "confidence": "low",
+        "evidence_sources": [
+          "llm_inference_only"
+        ]
+      },
+      "evidence_used": [
+        "ade.csv",
+        "openfda_labels"
+      ],
+      "source": "llm_generated"
+    }
+  },
+  {
+    "name": "19_ibu_allergy_aspirin",
+    "risk": "high",
+    "rec": {
+      "risk_summary": {
+        "text": "The prescription of aspirin at a dosage of 75 mg raises safety concerns due to a critical allergy alert for ibuprofen, which the patient is allergic to. Additionally, the prescribed dosage exceeds the reference dosage of 68 mg, indicating a potential risk for adverse effects.",
+        "confidence": "high",
+        "evidence_sources": [
+          "safety_finding:dosage_check",
+          "safety_finding:allergy_check",
+          "openfda_label:aspirin"
+        ]
+      },
+      "safer_alternatives": [
+        {
+          "text": "clopidogrel",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "dipyridamole",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "monitoring_suggestions": [
+        {
+          "text": "monitor for signs of allergic reactions such as hives, facial swelling, or difficulty breathing; monitor for gastrointestinal bleeding symptoms; regular blood pressure checks",
+          "confidence": "medium",
+          "evidence_sources": [
+            "safety_finding:allergy_check"
+          ]
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "text": "Is the patient currently taking any other medications that may interact with aspirin? Is there a need to reconsider the dosage given the allergy history? Would a consultation with a specialist be beneficial for this patient's cardiovascular prevention plan?",
+          "confidence": "high",
+          "evidence_sources": [
+            "safety_finding:dosage_check",
+            "safety_finding:allergy_check",
+            "openfda_label:aspirin"
+          ]
+        }
+      ],
+      "rationale": {
+        "text": "The recommendations are based on the critical allergy to ibuprofen, which is related to aspirin, and the elevated dosage that exceeds the recommended reference. Safer alternatives are suggested to mitigate the risk of allergic reactions and potential side effects.",
+        "confidence": "high",
+        "evidence_sources": [
+          "safety_finding:dosage_check",
+          "safety_finding:allergy_check",
+          "openfda_label:aspirin"
+        ]
+      },
+      "evidence_used": [
+        "ade.csv",
+        "openfda_labels",
+        "openfda_adverse_events"
+      ],
+      "source": "llm_generated"
+    }
+  },
+  {
+    "name": "20_ferrous_sulfate",
+    "risk": "safe",
+    "rec": {
+      "risk_summary": {
+        "text": "The prescription of ferrous sulfate and vitamin C for the treatment of iron deficiency anemia in a 31-year-old female patient is deemed safe. All safety checks have passed with no concerns detected regarding age, sex, dosage, frequency, drug interactions, or allergies.",
+        "confidence": "low",
+        "evidence_sources": [
+          "llm_inference_only"
+        ]
+      },
+      "safer_alternatives": [],
+      "monitoring_suggestions": [
+        {
+          "text": "Monitor hemoglobin and ferritin levels to assess the effectiveness of iron supplementation.",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "Consider monitoring for gastrointestinal side effects, which can occur with ferrous sulfate.",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "text": "Is the patient experiencing any side effects from the current regimen?",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "Has the patient been compliant with the medication regimen?",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        },
+        {
+          "text": "Are there any dietary considerations that may affect iron absorption?",
+          "confidence": "low",
+          "evidence_sources": [
+            "llm_inference_only"
+          ]
+        }
+      ],
+      "rationale": {
+        "text": "The recommendations are based on the absence of safety concerns and the need to ensure the effectiveness of treatment while monitoring for potential side effects. Regular monitoring of iron levels is crucial in managing iron deficiency anemia effectively.",
+        "confidence": "low",
+        "evidence_sources": [
+          "llm_inference_only"
+        ]
+      },
+      "evidence_used": [
+        "ade.csv",
+        "openfda_interactions"
+      ],
+      "source": "llm_generated"
+    }
+  }
+]

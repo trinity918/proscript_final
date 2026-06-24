@@ -1,0 +1,160 @@
+[
+  {
+    "case": "03_simvastatin_amlodipine",
+    "rx_condition": "Hyperlipidemia",
+    "rx_drugs": [
+      "amlodipine",
+      "simvastatin"
+    ],
+    "alternative": "atorvastatin",
+    "from_patient": "Ananya Iyer",
+    "patient_diagnosis": "Hyperlipidemia",
+    "diagnosis_match_pct": 100,
+    "med_overlap_pct": 0,
+    "patient_meds": [
+      "atorvastatin"
+    ],
+    "case_effectiveness": 8,
+    "case_completed": true,
+    "similarity": 0.769
+  },
+  {
+    "case": "04_isotretinoin_pregnant",
+    "rx_condition": "Acne",
+    "rx_drugs": [
+      "isotretinoin"
+    ],
+    "alternative": "doxycycline",
+    "from_patient": "Arjun Mehta",
+    "patient_diagnosis": "Acne Vulgaris",
+    "diagnosis_match_pct": 100,
+    "med_overlap_pct": 0,
+    "patient_meds": [
+      "adapalene",
+      "doxycycline"
+    ],
+    "case_effectiveness": 6,
+    "case_completed": true,
+    "similarity": 0.705
+  },
+  {
+    "case": "07_metformin",
+    "rx_condition": "Diabetes",
+    "rx_drugs": [
+      "metformin"
+    ],
+    "alternative": "glimepiride",
+    "from_patient": "Priya Sharma",
+    "patient_diagnosis": "Type 2 Diabetes",
+    "diagnosis_match_pct": 100,
+    "med_overlap_pct": 100,
+    "patient_meds": [
+      "glimepiride",
+      "metformin"
+    ],
+    "case_effectiveness": 7,
+    "case_completed": true,
+    "similarity": 0.755
+  },
+  {
+    "case": "09_lisinopril_hctz",
+    "rx_condition": "Hypertension",
+    "rx_drugs": [
+      "hydrochlorothiazide",
+      "lisinopril"
+    ],
+    "alternative": "losartan",
+    "from_patient": "Rajesh Kumar",
+    "patient_diagnosis": "Hypertension",
+    "diagnosis_match_pct": 100,
+    "med_overlap_pct": 0,
+    "patient_meds": [
+      "amlodipine",
+      "losartan"
+    ],
+    "case_effectiveness": 8,
+    "case_completed": true,
+    "similarity": 0.706
+  },
+  {
+    "case": "10_doxycycline",
+    "rx_condition": "Acne",
+    "rx_drugs": [
+      "doxycycline"
+    ],
+    "alternative": "adapalene",
+    "from_patient": "Arjun Mehta",
+    "patient_diagnosis": "Acne Vulgaris",
+    "diagnosis_match_pct": 100,
+    "med_overlap_pct": 100,
+    "patient_meds": [
+      "adapalene",
+      "doxycycline"
+    ],
+    "case_effectiveness": 6,
+    "case_completed": true,
+    "similarity": 0.868
+  },
+  {
+    "case": "16_pregnant_metformin",
+    "rx_condition": "Diabetes",
+    "rx_drugs": [
+      "metformin"
+    ],
+    "alternative": "glimepiride",
+    "from_patient": "Priya Sharma",
+    "patient_diagnosis": "Type 2 Diabetes",
+    "diagnosis_match_pct": 100,
+    "med_overlap_pct": 100,
+    "patient_meds": [
+      "glimepiride",
+      "metformin"
+    ],
+    "case_effectiveness": 7,
+    "case_completed": true,
+    "similarity": 0.766
+  },
+  {
+    "case": "17_elderly_polypharm",
+    "rx_condition": "Hypertension",
+    "rx_drugs": [
+      "atorvastatin",
+      "lisinopril",
+      "metformin"
+    ],
+    "alternative": "hydrochlorothiazide",
+    "from_patient": "Rohan Gupta",
+    "patient_diagnosis": "Hypertension",
+    "diagnosis_match_pct": 100,
+    "med_overlap_pct": 33,
+    "patient_meds": [
+      "aspirin",
+      "hydrochlorothiazide",
+      "lisinopril"
+    ],
+    "case_effectiveness": 7,
+    "case_completed": true,
+    "similarity": 0.802
+  },
+  {
+    "case": "17_elderly_polypharm",
+    "rx_condition": "Hypertension",
+    "rx_drugs": [
+      "atorvastatin",
+      "lisinopril",
+      "metformin"
+    ],
+    "alternative": "losartan",
+    "from_patient": "Rajesh Kumar",
+    "patient_diagnosis": "Hypertension",
+    "diagnosis_match_pct": 100,
+    "med_overlap_pct": 0,
+    "patient_meds": [
+      "amlodipine",
+      "losartan"
+    ],
+    "case_effectiveness": 8,
+    "case_completed": true,
+    "similarity": 0.748
+  }
+]

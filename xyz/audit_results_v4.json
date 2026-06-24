@@ -1,0 +1,2868 @@
+[
+  {
+    "name": "01_penicillin_allergy_amox",
+    "risk": "high",
+    "retrieved": [
+      {
+        "patient": "Aditya Joshi",
+        "diagnosis": "Upper Respiratory Infection",
+        "meds": [
+          "amoxicillin",
+          "cetirizine"
+        ],
+        "sim": 0.886
+      },
+      {
+        "patient": "Sneha Reddy",
+        "diagnosis": "Asthma",
+        "meds": [
+          "salbutamol",
+          "budesonide"
+        ],
+        "sim": 0.659
+      },
+      {
+        "patient": "Ananya Iyer",
+        "diagnosis": "Hyperlipidemia",
+        "meds": [
+          "atorvastatin"
+        ],
+        "sim": 0.642
+      },
+      {
+        "patient": "pAHI MAHI",
+        "diagnosis": "acne",
+        "meds": [
+          "doxycycline",
+          "spironolactone"
+        ],
+        "sim": 0.565
+      },
+      {
+        "patient": "Arjun Mehta",
+        "diagnosis": "Acne Vulgaris",
+        "meds": [
+          "doxycycline",
+          "adapalene"
+        ],
+        "sim": 0.503
+      }
+    ],
+    "rec": {
+      "risk_summary": {
+        "text": "The prescribed dosage of amoxicillin is significantly higher than the recommended amount, at 31 times the reference dose. Additionally, the frequency of administration is three times a day instead of the recommended once a day. There is also a risk of cross-reactivity since the patient is allergic to penicillin, which is in the same drug class as amoxicillin.",
+        "confidence": "high",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_engine:risk_level",
+          "safety_finding:dosage_check",
+          "ade_csv:dosage_check",
+          "safety_finding:frequency_check",
+          "ade_csv:frequency_check",
+          "safety_finding:allergy_check",
+          "openfda:allergy_check"
+        ]
+      },
+      "rationale": {
+        "text": "dosage_check: amoxicillin: prescribed 500.0mg vs ade.csv reference 16.0mg (31.2x) frequency_check: amoxicillin: 3x/day vs ade.csv reference 1x/day (3.0x) allergy_check: amoxicillin: patient allergic to penicillin \u2014 amoxicillin belongs to same drug class (cross-reactivity risk)",
+        "confidence": "high",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_finding:dosage_check",
+          "ade_csv:dosage_check",
+          "safety_finding:frequency_check",
+          "ade_csv:frequency_check",
+          "safety_finding:allergy_check",
+          "openfda:allergy_check"
+        ]
+      },
+      "safer_alternatives": [
+        {
+          "text": "Mucinex",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Bronchitis"
+          ]
+        },
+        {
+          "text": "azithromycin",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Bronchitis"
+          ]
+        },
+        {
+          "text": "Azithromycin Dose Pack",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Bronchitis"
+          ]
+        },
+        {
+          "text": "guaifenesin",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Bronchitis"
+          ]
+        }
+      ],
+      "monitoring_suggestions": [
+        {
+          "text": "amoxicillin: Severe cutaneous adverse reactions (SCAR): Monitor closely.",
+          "confidence": "high",
+          "source_type": "openfda",
+          "evidence_sources": [
+            "openfda:warnings:amoxicillin"
+          ]
+        },
+        {
+          "text": "amoxicillin: If patients develop skin rash they should be monitored closely, and amoxicillin discontinued if lesions progress.",
+          "confidence": "high",
+          "source_type": "openfda",
+          "evidence_sources": [
+            "openfda:warnings:amoxicillin"
+          ]
+        },
+        {
+          "text": "Watch for diarrhoea in amoxicillin therapy (among the most-reported adverse events in OpenFDA FAERS).",
+          "confidence": "high",
+          "source_type": "openfda",
+          "evidence_sources": [
+            "openfda:adverse_events:amoxicillin:diarrhoea"
+          ]
+        },
+        {
+          "text": "Watch for drug hypersensitivity in amoxicillin therapy (among the most-reported adverse events in OpenFDA FAERS).",
+          "confidence": "high",
+          "source_type": "openfda",
+          "evidence_sources": [
+            "openfda:adverse_events:amoxicillin:drug hypersensitivity"
+          ]
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "text": "Verify the intended dose -- the prescribed amount exceeds the reference dose in the dataset; was a higher dose intended?",
+          "confidence": "medium",
+          "source_type": "safety_engine",
+          "evidence_sources": [
+            "safety_finding:dosage_check",
+            "ade_csv:dosage_check"
+          ]
+        },
+        {
+          "text": "Verify the intended dosing frequency against the prescribed schedule.",
+          "confidence": "medium",
+          "source_type": "safety_engine",
+          "evidence_sources": [
+            "safety_finding:frequency_check",
+            "ade_csv:frequency_check"
+          ]
+        },
+        {
+          "text": "Confirm the nature and severity of the documented allergy before dispensing -- is it a true hypersensitivity?",
+          "confidence": "high",
+          "source_type": "safety_engine",
+          "evidence_sources": [
+            "safety_finding:allergy_check",
+            "openfda:allergy_check"
+          ]
+        }
+      ],
+      "evidence_used": [
+        "safety_engine",
+        "safety_finding",
+        "ade_csv",
+        "openfda"
+      ],
+      "source": "evidence_first_llm_summary"
+    }
+  },
+  {
+    "name": "02_warfarin_aspirin",
+    "risk": "high",
+    "retrieved": [
+      {
+        "patient": "Rohan Gupta",
+        "diagnosis": "Hypertension",
+        "meds": [
+          "lisinopril",
+          "hydrochlorothiazide",
+          "aspirin"
+        ],
+        "sim": 0.645
+      },
+      {
+        "patient": "Ananya Iyer",
+        "diagnosis": "Hyperlipidemia",
+        "meds": [
+          "atorvastatin"
+        ],
+        "sim": 0.617
+      },
+      {
+        "patient": "Manasvi Sharma",
+        "diagnosis": "Essential Hypertension",
+        "meds": [
+          "Amlodipine"
+        ],
+        "sim": 0.557
+      },
+      {
+        "patient": "Sneha Reddy",
+        "diagnosis": "Asthma",
+        "meds": [
+          "salbutamol",
+          "budesonide"
+        ],
+        "sim": 0.545
+      },
+      {
+        "patient": "Rajesh Kumar",
+        "diagnosis": "Hypertension",
+        "meds": [
+          "amlodipine",
+          "losartan"
+        ],
+        "sim": 0.541
+      }
+    ],
+    "rec": {
+      "risk_summary": {
+        "text": "There are significant safety concerns with this prescription. The patient is over the recommended age for aspirin use, the prescribed dosage exceeds the reference amount, and there is a moderate risk of increased bleeding due to the interaction between warfarin and aspirin.",
+        "confidence": "high",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_engine:risk_level",
+          "safety_finding:age_check",
+          "ade_csv:age_check",
+          "safety_finding:dosage_check",
+          "ade_csv:dosage_check",
+          "safety_finding:drug_interaction_check",
+          "openfda:drug_interaction_check"
+        ]
+      },
+      "rationale": {
+        "text": "age_check: aspirin not recommended for age 65 (range: 9-60) dosage_check: aspirin: prescribed 75.0mg vs ade.csv reference 68.0mg (1.1x) drug_interaction_check: warfarin + aspirin: table 3: drugs that can increase the risk of bleeding drug class specific drugs anticoagulants argatroban, dabigatran, bivalirudin, desirudin, heparin, lepirudin antiplatelet agents aspirin, cilostazol, clopidogrel, dipyridamole, prasugrel, ticlopidine non-steroidal anti-inflammatory agents celecoxib, diclofenac, diflunisal, fenoprofen, ibuprofen, indomethacin, ketoprofen, ketorolac, mefenamic acid, naproxen, oxaprozin, piroxicam, sulindac serotonin reuptake inhibitors citalopram, desvenlafaxine (severity: moderate)",
+        "confidence": "high",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_finding:age_check",
+          "ade_csv:age_check",
+          "safety_finding:dosage_check",
+          "ade_csv:dosage_check",
+          "safety_finding:drug_interaction_check",
+          "openfda:drug_interaction_check"
+        ]
+      },
+      "safer_alternatives": [
+        {
+          "text": "nitroglycerin",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Angina"
+          ]
+        },
+        {
+          "text": "Ranexa",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Angina"
+          ]
+        },
+        {
+          "text": "metoprolol",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Angina"
+          ]
+        },
+        {
+          "text": "isosorbide mononitrate",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Angina"
+          ]
+        }
+      ],
+      "monitoring_suggestions": [
+        {
+          "text": "warfarin: Perform regular monitoring of INR in all treated patients.",
+          "confidence": "high",
+          "source_type": "openfda",
+          "evidence_sources": [
+            "openfda:warnings:warfarin"
+          ]
+        },
+        {
+          "text": "warfarin: For a patient receiving long-term anticoagulant treatment, periodically reassess the risk-benefit ratio of continuing such treatment in the individual patient.",
+          "confidence": "high",
+          "source_type": "openfda",
+          "evidence_sources": [
+            "openfda:warnings:warfarin"
+          ]
+        },
+        {
+          "text": "Watch for fatigue in aspirin therapy (among the most-reported adverse events in OpenFDA FAERS).",
+          "confidence": "high",
+          "source_type": "openfda",
+          "evidence_sources": [
+            "openfda:adverse_events:aspirin:fatigue"
+          ]
+        },
+        {
+          "text": "Watch for nausea in aspirin therapy (among the most-reported adverse events in OpenFDA FAERS).",
+          "confidence": "high",
+          "source_type": "openfda",
+          "evidence_sources": [
+            "openfda:adverse_events:aspirin:nausea"
+          ]
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "text": "Confirm the drug is appropriate for the patient's age.",
+          "confidence": "medium",
+          "source_type": "safety_engine",
+          "evidence_sources": [
+            "safety_finding:age_check",
+            "ade_csv:age_check"
+          ]
+        },
+        {
+          "text": "Verify the intended dose -- the prescribed amount exceeds the reference dose in the dataset; was a higher dose intended?",
+          "confidence": "medium",
+          "source_type": "safety_engine",
+          "evidence_sources": [
+            "safety_finding:dosage_check",
+            "ade_csv:dosage_check"
+          ]
+        },
+        {
+          "text": "Is concurrent use of the interacting drugs clinically necessary, or can one agent be substituted or separated in timing?",
+          "confidence": "high",
+          "source_type": "safety_engine",
+          "evidence_sources": [
+            "safety_finding:drug_interaction_check",
+            "openfda:drug_interaction_check"
+          ]
+        }
+      ],
+      "evidence_used": [
+        "safety_engine",
+        "safety_finding",
+        "ade_csv",
+        "openfda"
+      ],
+      "source": "evidence_first_llm_summary"
+    }
+  },
+  {
+    "name": "03_simvastatin_amlodipine",
+    "risk": "high",
+    "retrieved": [
+      {
+        "patient": "Ananya Iyer",
+        "diagnosis": "Hyperlipidemia",
+        "meds": [
+          "atorvastatin"
+        ],
+        "sim": 0.769
+      },
+      {
+        "patient": "Rajesh Kumar",
+        "diagnosis": "Hypertension",
+        "meds": [
+          "amlodipine",
+          "losartan"
+        ],
+        "sim": 0.731
+      },
+      {
+        "patient": "Manasvi Sharma",
+        "diagnosis": "Essential Hypertension",
+        "meds": [
+          "Amlodipine"
+        ],
+        "sim": 0.698
+      },
+      {
+        "patient": "Rohan Gupta",
+        "diagnosis": "Hypertension",
+        "meds": [
+          "lisinopril",
+          "hydrochlorothiazide",
+          "aspirin"
+        ],
+        "sim": 0.566
+      },
+      {
+        "patient": "Vikram Patel",
+        "diagnosis": "Migraine",
+        "meds": [
+          "sumatriptan",
+          "propranolol"
+        ],
+        "sim": 0.558
+      }
+    ],
+    "rec": {
+      "risk_summary": {
+        "text": "The prescribed dosage of simvastatin at 40.0 mg is significantly higher than the recommended maximum of 4.0 mg, which is a tenfold increase. Additionally, there are severe drug interactions between simvastatin and amlodipine, particularly at doses greater than 20 mg daily.",
+        "confidence": "high",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_engine:risk_level",
+          "safety_finding:dosage_check",
+          "ade_csv:dosage_check",
+          "safety_finding:drug_interaction_check",
+          "openfda:drug_interaction_check"
+        ]
+      },
+      "rationale": {
+        "text": "dosage_check: simvastatin: prescribed 40.0mg vs ade.csv reference 4.0mg (10.0x) drug_interaction_check: simvastatin + amlodipine: 7 drug interactions do not exceed doses greater than 20 mg daily of simvastatin (severity: severe)",
+        "confidence": "high",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_finding:dosage_check",
+          "ade_csv:dosage_check",
+          "safety_finding:drug_interaction_check",
+          "openfda:drug_interaction_check"
+        ]
+      },
+      "safer_alternatives": [
+        {
+          "text": "atorvastatin",
+          "confidence": "medium",
+          "source_type": "faiss",
+          "evidence_sources": [
+            "faiss:similar_case:Ananya Iyer:Hyperlipidemia"
+          ]
+        },
+        {
+          "text": "Lipitor",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Cholesterol"
+          ]
+        },
+        {
+          "text": "Zetia",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Cholesterol"
+          ]
+        },
+        {
+          "text": "ezetimibe",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Cholesterol"
+          ]
+        },
+        {
+          "text": "Crestor",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Cholesterol"
+          ]
+        }
+      ],
+      "monitoring_suggestions": [
+        {
+          "text": "Watch for fatigue in amlodipine therapy (among the most-reported adverse events in OpenFDA FAERS).",
+          "confidence": "high",
+          "source_type": "openfda",
+          "evidence_sources": [
+            "openfda:adverse_events:amlodipine:fatigue"
+          ]
+        },
+        {
+          "text": "Watch for nausea in amlodipine therapy (among the most-reported adverse events in OpenFDA FAERS).",
+          "confidence": "high",
+          "source_type": "openfda",
+          "evidence_sources": [
+            "openfda:adverse_events:amlodipine:nausea"
+          ]
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "text": "Verify the intended dose -- the prescribed amount exceeds the reference dose in the dataset; was a higher dose intended?",
+          "confidence": "medium",
+          "source_type": "safety_engine",
+          "evidence_sources": [
+            "safety_finding:dosage_check",
+            "ade_csv:dosage_check"
+          ]
+        },
+        {
+          "text": "Is concurrent use of the interacting drugs clinically necessary, or can one agent be substituted or separated in timing?",
+          "confidence": "high",
+          "source_type": "safety_engine",
+          "evidence_sources": [
+            "safety_finding:drug_interaction_check",
+            "openfda:drug_interaction_check"
+          ]
+        }
+      ],
+      "evidence_used": [
+        "safety_engine",
+        "safety_finding",
+        "ade_csv",
+        "openfda",
+        "faiss"
+      ],
+      "source": "evidence_first_llm_summary"
+    }
+  },
+  {
+    "name": "04_isotretinoin_pregnant",
+    "risk": "high",
+    "retrieved": [
+      {
+        "patient": "Arjun Mehta",
+        "diagnosis": "Acne Vulgaris",
+        "meds": [
+          "doxycycline",
+          "adapalene"
+        ],
+        "sim": 0.705
+      },
+      {
+        "patient": "pAHI MAHI",
+        "diagnosis": "acne",
+        "meds": [
+          "doxycycline",
+          "spironolactone"
+        ],
+        "sim": 0.664
+      },
+      {
+        "patient": "Ananya Iyer",
+        "diagnosis": "Hyperlipidemia",
+        "meds": [
+          "atorvastatin"
+        ],
+        "sim": 0.512
+      },
+      {
+        "patient": "Vikram Patel",
+        "diagnosis": "Migraine",
+        "meds": [
+          "sumatriptan",
+          "propranolol"
+        ],
+        "sim": 0.477
+      },
+      {
+        "patient": "Meera Nair",
+        "diagnosis": "Iron Deficiency Anemia",
+        "meds": [
+          "ferrous sulfate",
+          "vitamin c"
+        ],
+        "sim": 0.454
+      }
+    ],
+    "rec": {
+      "risk_summary": {
+        "text": "The prescribed dosage of 40.0 mg is significantly higher than the recommended reference of 10.0 mg, which is four times the safe amount. Additionally, this medication is contraindicated in pregnancy, indicating a high risk for patients who may be pregnant.",
+        "confidence": "high",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_engine:risk_level",
+          "safety_finding:dosage_check",
+          "ade_csv:dosage_check",
+          "safety_finding:pregnancy_check",
+          "openfda:pregnancy_check"
+        ]
+      },
+      "rationale": {
+        "text": "dosage_check: isotretinoin: prescribed 40.0mg vs ade.csv reference 10.0mg (4.0x) pregnancy_check: isotretinoin: CONTRAINDICATED in pregnancy (OpenFDA: pregnancy Category X or equivalent)",
+        "confidence": "high",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_finding:dosage_check",
+          "ade_csv:dosage_check",
+          "safety_finding:pregnancy_check",
+          "openfda:pregnancy_check"
+        ]
+      },
+      "safer_alternatives": [
+        {
+          "text": "doxycycline",
+          "confidence": "medium",
+          "source_type": "faiss",
+          "evidence_sources": [
+            "faiss:similar_case:Arjun Mehta:Acne Vulgaris"
+          ]
+        },
+        {
+          "text": "spironolactone",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Acne"
+          ]
+        },
+        {
+          "text": "minocycline",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Acne"
+          ]
+        },
+        {
+          "text": "Accutane",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Acne"
+          ]
+        },
+        {
+          "text": "clindamycin",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Acne"
+          ]
+        }
+      ],
+      "monitoring_suggestions": [
+        {
+          "text": "isotretinoin: Patients should be monitored closely for severe skin reactions, and discontinuation of isotretinoin capsules should be considered if warranted.",
+          "confidence": "high",
+          "source_type": "openfda",
+          "evidence_sources": [
+            "openfda:warnings:isotretinoin"
+          ]
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "text": "Verify the intended dose -- the prescribed amount exceeds the reference dose in the dataset; was a higher dose intended?",
+          "confidence": "medium",
+          "source_type": "safety_engine",
+          "evidence_sources": [
+            "safety_finding:dosage_check",
+            "ade_csv:dosage_check"
+          ]
+        },
+        {
+          "text": "Confirm pregnancy status and gestational age; review whether a pregnancy-safe alternative is appropriate.",
+          "confidence": "high",
+          "source_type": "safety_engine",
+          "evidence_sources": [
+            "safety_finding:pregnancy_check",
+            "openfda:pregnancy_check"
+          ]
+        }
+      ],
+      "evidence_used": [
+        "safety_engine",
+        "safety_finding",
+        "ade_csv",
+        "openfda",
+        "faiss"
+      ],
+      "source": "evidence_first_llm_summary",
+      "pregnancy_filtered": [
+        "adapalene"
+      ]
+    }
+  },
+  {
+    "name": "05_amox_5000mg",
+    "risk": "low",
+    "retrieved": [
+      {
+        "patient": "Aditya Joshi",
+        "diagnosis": "Upper Respiratory Infection",
+        "meds": [
+          "amoxicillin",
+          "cetirizine"
+        ],
+        "sim": 0.912
+      },
+      {
+        "patient": "Sneha Reddy",
+        "diagnosis": "Asthma",
+        "meds": [
+          "salbutamol",
+          "budesonide"
+        ],
+        "sim": 0.634
+      },
+      {
+        "patient": "Ananya Iyer",
+        "diagnosis": "Hyperlipidemia",
+        "meds": [
+          "atorvastatin"
+        ],
+        "sim": 0.59
+      },
+      {
+        "patient": "pAHI MAHI",
+        "diagnosis": "acne",
+        "meds": [
+          "doxycycline",
+          "spironolactone"
+        ],
+        "sim": 0.516
+      },
+      {
+        "patient": "Arjun Mehta",
+        "diagnosis": "Acne Vulgaris",
+        "meds": [
+          "doxycycline",
+          "adapalene"
+        ],
+        "sim": 0.483
+      }
+    ],
+    "rec": {
+      "risk_summary": {
+        "text": "The prescribed dosage of amoxicillin is significantly higher than the recommended amount, at 312.5 times the reference dose. Additionally, the frequency of administration is three times a day, while the reference suggests it should be taken once a day.",
+        "confidence": "medium",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_engine:risk_level",
+          "safety_finding:dosage_check",
+          "ade_csv:dosage_check",
+          "safety_finding:frequency_check",
+          "ade_csv:frequency_check"
+        ]
+      },
+      "rationale": {
+        "text": "dosage_check: amoxicillin: prescribed 5000.0mg vs ade.csv reference 16.0mg (312.5x) frequency_check: amoxicillin: 3x/day vs ade.csv reference 1x/day (3.0x)",
+        "confidence": "medium",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_finding:dosage_check",
+          "ade_csv:dosage_check",
+          "safety_finding:frequency_check",
+          "ade_csv:frequency_check"
+        ]
+      },
+      "safer_alternatives": [
+        {
+          "text": "Mucinex",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Bronchitis"
+          ]
+        },
+        {
+          "text": "azithromycin",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Bronchitis"
+          ]
+        },
+        {
+          "text": "Azithromycin Dose Pack",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Bronchitis"
+          ]
+        },
+        {
+          "text": "guaifenesin",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Bronchitis"
+          ]
+        }
+      ],
+      "monitoring_suggestions": [
+        {
+          "text": "amoxicillin: Severe cutaneous adverse reactions (SCAR): Monitor closely.",
+          "confidence": "high",
+          "source_type": "openfda",
+          "evidence_sources": [
+            "openfda:warnings:amoxicillin"
+          ]
+        },
+        {
+          "text": "amoxicillin: If patients develop skin rash they should be monitored closely, and amoxicillin discontinued if lesions progress.",
+          "confidence": "high",
+          "source_type": "openfda",
+          "evidence_sources": [
+            "openfda:warnings:amoxicillin"
+          ]
+        },
+        {
+          "text": "Watch for diarrhoea in amoxicillin therapy (among the most-reported adverse events in OpenFDA FAERS).",
+          "confidence": "high",
+          "source_type": "openfda",
+          "evidence_sources": [
+            "openfda:adverse_events:amoxicillin:diarrhoea"
+          ]
+        },
+        {
+          "text": "Watch for drug hypersensitivity in amoxicillin therapy (among the most-reported adverse events in OpenFDA FAERS).",
+          "confidence": "high",
+          "source_type": "openfda",
+          "evidence_sources": [
+            "openfda:adverse_events:amoxicillin:drug hypersensitivity"
+          ]
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "text": "Verify the intended dose -- the prescribed amount exceeds the reference dose in the dataset; was a higher dose intended?",
+          "confidence": "medium",
+          "source_type": "safety_engine",
+          "evidence_sources": [
+            "safety_finding:dosage_check",
+            "ade_csv:dosage_check"
+          ]
+        },
+        {
+          "text": "Verify the intended dosing frequency against the prescribed schedule.",
+          "confidence": "medium",
+          "source_type": "safety_engine",
+          "evidence_sources": [
+            "safety_finding:frequency_check",
+            "ade_csv:frequency_check"
+          ]
+        }
+      ],
+      "evidence_used": [
+        "safety_engine",
+        "safety_finding",
+        "ade_csv",
+        "openfda"
+      ],
+      "source": "evidence_first_llm_summary"
+    }
+  },
+  {
+    "name": "06_safe_amox_500",
+    "risk": "safe",
+    "retrieved": [
+      {
+        "patient": "Aditya Joshi",
+        "diagnosis": "Upper Respiratory Infection",
+        "meds": [
+          "amoxicillin",
+          "cetirizine"
+        ],
+        "sim": 0.916
+      },
+      {
+        "patient": "Sneha Reddy",
+        "diagnosis": "Asthma",
+        "meds": [
+          "salbutamol",
+          "budesonide"
+        ],
+        "sim": 0.639
+      },
+      {
+        "patient": "Ananya Iyer",
+        "diagnosis": "Hyperlipidemia",
+        "meds": [
+          "atorvastatin"
+        ],
+        "sim": 0.596
+      },
+      {
+        "patient": "pAHI MAHI",
+        "diagnosis": "acne",
+        "meds": [
+          "doxycycline",
+          "spironolactone"
+        ],
+        "sim": 0.521
+      },
+      {
+        "patient": "Arjun Mehta",
+        "diagnosis": "Acne Vulgaris",
+        "meds": [
+          "doxycycline",
+          "adapalene"
+        ],
+        "sim": 0.491
+      }
+    ],
+    "rec": {
+      "risk_summary": {
+        "text": "The prescribed dosage of 500.0 mg is significantly higher than the recommended reference of 16.0 mg, and the frequency of 3 times a day exceeds the reference of once a day. These findings indicate potential safety concerns with the current prescription.",
+        "confidence": "medium",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_engine:risk_level",
+          "safety_finding:dosage_check",
+          "ade_csv:dosage_check",
+          "safety_finding:frequency_check",
+          "ade_csv:frequency_check"
+        ]
+      },
+      "rationale": {
+        "text": "dosage_check: amoxicillin: prescribed 500.0mg vs ade.csv reference 16.0mg (31.2x) frequency_check: amoxicillin: 3x/day vs ade.csv reference 1x/day (3.0x)",
+        "confidence": "medium",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_finding:dosage_check",
+          "ade_csv:dosage_check",
+          "safety_finding:frequency_check",
+          "ade_csv:frequency_check"
+        ]
+      },
+      "safer_alternatives": [
+        {
+          "text": "Mucinex",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Bronchitis"
+          ]
+        },
+        {
+          "text": "azithromycin",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Bronchitis"
+          ]
+        },
+        {
+          "text": "Azithromycin Dose Pack",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Bronchitis"
+          ]
+        },
+        {
+          "text": "guaifenesin",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Bronchitis"
+          ]
+        }
+      ],
+      "monitoring_suggestions": [
+        {
+          "text": "amoxicillin: Severe cutaneous adverse reactions (SCAR): Monitor closely.",
+          "confidence": "high",
+          "source_type": "openfda",
+          "evidence_sources": [
+            "openfda:warnings:amoxicillin"
+          ]
+        },
+        {
+          "text": "amoxicillin: If patients develop skin rash they should be monitored closely, and amoxicillin discontinued if lesions progress.",
+          "confidence": "high",
+          "source_type": "openfda",
+          "evidence_sources": [
+            "openfda:warnings:amoxicillin"
+          ]
+        },
+        {
+          "text": "Watch for diarrhoea in amoxicillin therapy (among the most-reported adverse events in OpenFDA FAERS).",
+          "confidence": "high",
+          "source_type": "openfda",
+          "evidence_sources": [
+            "openfda:adverse_events:amoxicillin:diarrhoea"
+          ]
+        },
+        {
+          "text": "Watch for drug hypersensitivity in amoxicillin therapy (among the most-reported adverse events in OpenFDA FAERS).",
+          "confidence": "high",
+          "source_type": "openfda",
+          "evidence_sources": [
+            "openfda:adverse_events:amoxicillin:drug hypersensitivity"
+          ]
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "text": "Verify the intended dose -- the prescribed amount exceeds the reference dose in the dataset; was a higher dose intended?",
+          "confidence": "medium",
+          "source_type": "safety_engine",
+          "evidence_sources": [
+            "safety_finding:dosage_check",
+            "ade_csv:dosage_check"
+          ]
+        },
+        {
+          "text": "Verify the intended dosing frequency against the prescribed schedule.",
+          "confidence": "medium",
+          "source_type": "safety_engine",
+          "evidence_sources": [
+            "safety_finding:frequency_check",
+            "ade_csv:frequency_check"
+          ]
+        }
+      ],
+      "evidence_used": [
+        "safety_engine",
+        "safety_finding",
+        "ade_csv",
+        "openfda"
+      ],
+      "source": "evidence_first_llm_summary"
+    }
+  },
+  {
+    "name": "07_metformin",
+    "risk": "safe",
+    "retrieved": [
+      {
+        "patient": "Priya Sharma",
+        "diagnosis": "Type 2 Diabetes",
+        "meds": [
+          "metformin",
+          "glimepiride"
+        ],
+        "sim": 0.755
+      },
+      {
+        "patient": "Ananya Iyer",
+        "diagnosis": "Hyperlipidemia",
+        "meds": [
+          "atorvastatin"
+        ],
+        "sim": 0.503
+      },
+      {
+        "patient": "Meera Nair",
+        "diagnosis": "Iron Deficiency Anemia",
+        "meds": [
+          "ferrous sulfate",
+          "vitamin c"
+        ],
+        "sim": 0.447
+      },
+      {
+        "patient": "Aditya Joshi",
+        "diagnosis": "Upper Respiratory Infection",
+        "meds": [
+          "amoxicillin",
+          "cetirizine"
+        ],
+        "sim": 0.444
+      },
+      {
+        "patient": "Arjun Mehta",
+        "diagnosis": "Acne Vulgaris",
+        "meds": [
+          "doxycycline",
+          "adapalene"
+        ],
+        "sim": 0.435
+      }
+    ],
+    "rec": {
+      "risk_summary": {
+        "text": "The prescription is considered safe overall; however, it is important to note that metformin is not recommended for female patients. Additionally, the prescribed dosage of 500.0mg significantly exceeds the recommended reference dosage of 54.0mg.",
+        "confidence": "medium",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_engine:risk_level",
+          "safety_finding:sex_check",
+          "ade_csv:sex_check",
+          "safety_finding:dosage_check",
+          "ade_csv:dosage_check"
+        ]
+      },
+      "rationale": {
+        "text": "sex_check: metformin not recommended for female patients dosage_check: metformin: prescribed 500.0mg vs ade.csv reference 54.0mg (9.3x)",
+        "confidence": "medium",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_finding:sex_check",
+          "ade_csv:sex_check",
+          "safety_finding:dosage_check",
+          "ade_csv:dosage_check"
+        ]
+      },
+      "safer_alternatives": [
+        {
+          "text": "glimepiride",
+          "confidence": "medium",
+          "source_type": "faiss",
+          "evidence_sources": [
+            "faiss:similar_case:Priya Sharma:Type 2 Diabetes"
+          ]
+        },
+        {
+          "text": "Farxiga",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Diabetes (Type 2)"
+          ]
+        },
+        {
+          "text": "Trulicity",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Diabetes (Type 2)"
+          ]
+        },
+        {
+          "text": "Rybelsus",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Diabetes (Type 2)"
+          ]
+        },
+        {
+          "text": "dapagliflozin",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Diabetes (Type 2)"
+          ]
+        }
+      ],
+      "monitoring_suggestions": [
+        {
+          "text": "metformin: Thereafter, glycosylated hemoglobin should be measured at intervals of approximately 3 months.",
+          "confidence": "high",
+          "source_type": "openfda",
+          "evidence_sources": [
+            "openfda:warnings:metformin"
+          ]
+        },
+        {
+          "text": "metformin: Recommendations for Use in Renal Impairment Assess renal function prior to initiation of metformin hydrochloride extended-release tablets and periodically thereafter.",
+          "confidence": "high",
+          "source_type": "openfda",
+          "evidence_sources": [
+            "openfda:warnings:metformin"
+          ]
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "text": "Confirm the drug is appropriate for the patient's sex.",
+          "confidence": "medium",
+          "source_type": "safety_engine",
+          "evidence_sources": [
+            "safety_finding:sex_check",
+            "ade_csv:sex_check"
+          ]
+        },
+        {
+          "text": "Verify the intended dose -- the prescribed amount exceeds the reference dose in the dataset; was a higher dose intended?",
+          "confidence": "medium",
+          "source_type": "safety_engine",
+          "evidence_sources": [
+            "safety_finding:dosage_check",
+            "ade_csv:dosage_check"
+          ]
+        }
+      ],
+      "evidence_used": [
+        "safety_engine",
+        "safety_finding",
+        "ade_csv",
+        "openfda",
+        "faiss"
+      ],
+      "source": "evidence_first_llm_summary"
+    }
+  },
+  {
+    "name": "08_atorvastatin",
+    "risk": "safe",
+    "retrieved": [
+      {
+        "patient": "Ananya Iyer",
+        "diagnosis": "Hyperlipidemia",
+        "meds": [
+          "atorvastatin"
+        ],
+        "sim": 0.984
+      },
+      {
+        "patient": "Rohan Gupta",
+        "diagnosis": "Hypertension",
+        "meds": [
+          "lisinopril",
+          "hydrochlorothiazide",
+          "aspirin"
+        ],
+        "sim": 0.597
+      },
+      {
+        "patient": "pAHI MAHI",
+        "diagnosis": "acne",
+        "meds": [
+          "doxycycline",
+          "spironolactone"
+        ],
+        "sim": 0.594
+      },
+      {
+        "patient": "Sneha Reddy",
+        "diagnosis": "Asthma",
+        "meds": [
+          "salbutamol",
+          "budesonide"
+        ],
+        "sim": 0.563
+      },
+      {
+        "patient": "Manasvi Sharma",
+        "diagnosis": "Essential Hypertension",
+        "meds": [
+          "Amlodipine"
+        ],
+        "sim": 0.541
+      }
+    ],
+    "rec": {
+      "risk_summary": {
+        "text": "There are no safety concerns identified, and standard clinical judgment should be applied.",
+        "confidence": "medium",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_engine:all_checks_passed"
+        ]
+      },
+      "rationale": {
+        "text": "No safety concerns were identified by the rule-based checks; standard clinical judgment applies.",
+        "confidence": "medium",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_engine:all_checks_passed"
+        ]
+      },
+      "safer_alternatives": [],
+      "monitoring_suggestions": [
+        {
+          "text": "Watch for fatigue in atorvastatin therapy (among the most-reported adverse events in OpenFDA FAERS).",
+          "confidence": "high",
+          "source_type": "openfda",
+          "evidence_sources": [
+            "openfda:adverse_events:atorvastatin:fatigue"
+          ]
+        },
+        {
+          "text": "Watch for drug ineffective in atorvastatin therapy (among the most-reported adverse events in OpenFDA FAERS).",
+          "confidence": "high",
+          "source_type": "openfda",
+          "evidence_sources": [
+            "openfda:adverse_events:atorvastatin:drug ineffective"
+          ]
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "text": "Has the patient previously tolerated atorvastatin? Its most-reported adverse event in OpenFDA FAERS is fatigue.",
+          "confidence": "high",
+          "source_type": "openfda",
+          "evidence_sources": [
+            "openfda:adverse_events:atorvastatin:fatigue"
+          ]
+        }
+      ],
+      "evidence_used": [
+        "safety_engine",
+        "openfda"
+      ],
+      "source": "evidence_first_llm_summary"
+    }
+  },
+  {
+    "name": "09_lisinopril_hctz",
+    "risk": "low",
+    "retrieved": [
+      {
+        "patient": "Rohan Gupta",
+        "diagnosis": "Hypertension",
+        "meds": [
+          "lisinopril",
+          "hydrochlorothiazide",
+          "aspirin"
+        ],
+        "sim": 0.949
+      },
+      {
+        "patient": "Manasvi Sharma",
+        "diagnosis": "Essential Hypertension",
+        "meds": [
+          "Amlodipine"
+        ],
+        "sim": 0.782
+      },
+      {
+        "patient": "Rajesh Kumar",
+        "diagnosis": "Hypertension",
+        "meds": [
+          "amlodipine",
+          "losartan"
+        ],
+        "sim": 0.706
+      },
+      {
+        "patient": "Ananya Iyer",
+        "diagnosis": "Hyperlipidemia",
+        "meds": [
+          "atorvastatin"
+        ],
+        "sim": 0.593
+      },
+      {
+        "patient": "Sneha Reddy",
+        "diagnosis": "Asthma",
+        "meds": [
+          "salbutamol",
+          "budesonide"
+        ],
+        "sim": 0.554
+      }
+    ],
+    "rec": {
+      "risk_summary": {
+        "text": "Lisinopril is not recommended for individuals aged 62, as the suggested age range is 5-55. Additionally, there may be an incompatibility between lisinopril and hydrochlorothiazide.",
+        "confidence": "medium",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_engine:risk_level",
+          "safety_finding:age_check",
+          "ade_csv:age_check",
+          "safety_finding:drug_interaction_check",
+          "ade_csv:drug_interaction_check"
+        ]
+      },
+      "rationale": {
+        "text": "age_check: lisinopril not recommended for age 62 (range: 5-55) drug_interaction_check: lisinopril and hydrochlorothiazide may be incompatible (similarity score: 45/100)",
+        "confidence": "medium",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_finding:age_check",
+          "ade_csv:age_check",
+          "safety_finding:drug_interaction_check",
+          "ade_csv:drug_interaction_check"
+        ]
+      },
+      "safer_alternatives": [
+        {
+          "text": "losartan",
+          "confidence": "medium",
+          "source_type": "faiss",
+          "evidence_sources": [
+            "faiss:similar_case:Rajesh Kumar:Hypertension"
+          ]
+        },
+        {
+          "text": "Benicar",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Hypertension"
+          ]
+        },
+        {
+          "text": "furosemide",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Hypertension"
+          ]
+        },
+        {
+          "text": "Cozaar",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Hypertension"
+          ]
+        },
+        {
+          "text": "Bystolic",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Hypertension"
+          ]
+        }
+      ],
+      "monitoring_suggestions": [
+        {
+          "text": "lisinopril: 5.3 Impaired Renal Function Monitor renal function periodically in patients treated with lisinopril.",
+          "confidence": "high",
+          "source_type": "openfda",
+          "evidence_sources": [
+            "openfda:warnings:lisinopril"
+          ]
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "text": "Confirm the drug is appropriate for the patient's age.",
+          "confidence": "medium",
+          "source_type": "safety_engine",
+          "evidence_sources": [
+            "safety_finding:age_check",
+            "ade_csv:age_check"
+          ]
+        },
+        {
+          "text": "Is concurrent use of the interacting drugs clinically necessary, or can one agent be substituted or separated in timing?",
+          "confidence": "medium",
+          "source_type": "safety_engine",
+          "evidence_sources": [
+            "safety_finding:drug_interaction_check",
+            "ade_csv:drug_interaction_check"
+          ]
+        }
+      ],
+      "evidence_used": [
+        "safety_engine",
+        "safety_finding",
+        "ade_csv",
+        "openfda",
+        "faiss"
+      ],
+      "source": "evidence_first_llm_summary"
+    }
+  },
+  {
+    "name": "10_doxycycline",
+    "risk": "safe",
+    "retrieved": [
+      {
+        "patient": "Arjun Mehta",
+        "diagnosis": "Acne Vulgaris",
+        "meds": [
+          "doxycycline",
+          "adapalene"
+        ],
+        "sim": 0.868
+      },
+      {
+        "patient": "pAHI MAHI",
+        "diagnosis": "acne",
+        "meds": [
+          "doxycycline",
+          "spironolactone"
+        ],
+        "sim": 0.794
+      },
+      {
+        "patient": "Ananya Iyer",
+        "diagnosis": "Hyperlipidemia",
+        "meds": [
+          "atorvastatin"
+        ],
+        "sim": 0.593
+      },
+      {
+        "patient": "Aditya Joshi",
+        "diagnosis": "Upper Respiratory Infection",
+        "meds": [
+          "amoxicillin",
+          "cetirizine"
+        ],
+        "sim": 0.572
+      },
+      {
+        "patient": "Sneha Reddy",
+        "diagnosis": "Asthma",
+        "meds": [
+          "salbutamol",
+          "budesonide"
+        ],
+        "sim": 0.458
+      }
+    ],
+    "rec": {
+      "risk_summary": {
+        "text": "The prescribed dosage of 100.0mg is significantly higher than the reference dosage of 2.0mg, indicating a potential risk.",
+        "confidence": "medium",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_engine:risk_level",
+          "safety_finding:dosage_check",
+          "ade_csv:dosage_check"
+        ]
+      },
+      "rationale": {
+        "text": "dosage_check: doxycycline: prescribed 100.0mg vs ade.csv reference 2.0mg (50.0x)",
+        "confidence": "medium",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_finding:dosage_check",
+          "ade_csv:dosage_check"
+        ]
+      },
+      "safer_alternatives": [
+        {
+          "text": "adapalene",
+          "confidence": "medium",
+          "source_type": "faiss",
+          "evidence_sources": [
+            "faiss:similar_case:Arjun Mehta:Acne Vulgaris"
+          ]
+        },
+        {
+          "text": "spironolactone",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Acne"
+          ]
+        },
+        {
+          "text": "minocycline",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Acne"
+          ]
+        },
+        {
+          "text": "Accutane",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Acne"
+          ]
+        },
+        {
+          "text": "clindamycin",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Acne"
+          ]
+        }
+      ],
+      "monitoring_suggestions": [
+        {
+          "text": "doxycycline: Since intracranial pressure can remain elevated for weeks after drug cessation patients should be monitored until they stabilize.",
+          "confidence": "high",
+          "source_type": "openfda",
+          "evidence_sources": [
+            "openfda:warnings:doxycycline"
+          ]
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "text": "Verify the intended dose -- the prescribed amount exceeds the reference dose in the dataset; was a higher dose intended?",
+          "confidence": "medium",
+          "source_type": "safety_engine",
+          "evidence_sources": [
+            "safety_finding:dosage_check",
+            "ade_csv:dosage_check"
+          ]
+        }
+      ],
+      "evidence_used": [
+        "safety_engine",
+        "safety_finding",
+        "ade_csv",
+        "openfda",
+        "faiss"
+      ],
+      "source": "evidence_first_llm_summary"
+    }
+  },
+  {
+    "name": "11_sumatriptan_propranolol",
+    "risk": "low",
+    "retrieved": [
+      {
+        "patient": "Vikram Patel",
+        "diagnosis": "Migraine",
+        "meds": [
+          "sumatriptan",
+          "propranolol"
+        ],
+        "sim": 1.0
+      },
+      {
+        "patient": "Rohan Gupta",
+        "diagnosis": "Hypertension",
+        "meds": [
+          "lisinopril",
+          "hydrochlorothiazide",
+          "aspirin"
+        ],
+        "sim": 0.578
+      },
+      {
+        "patient": "Kavita Deshmukh",
+        "diagnosis": "Hypothyroidism",
+        "meds": [
+          "levothyroxine"
+        ],
+        "sim": 0.573
+      },
+      {
+        "patient": "Manasvi Sharma",
+        "diagnosis": "Essential Hypertension",
+        "meds": [
+          "Amlodipine"
+        ],
+        "sim": 0.567
+      },
+      {
+        "patient": "Rajesh Kumar",
+        "diagnosis": "Hypertension",
+        "meds": [
+          "amlodipine",
+          "losartan"
+        ],
+        "sim": 0.56
+      }
+    ],
+    "rec": {
+      "risk_summary": {
+        "text": "The prescribed dosage of sumatriptan is slightly higher than the recommended reference dose. Additionally, there may be a potential incompatibility between sumatriptan and propranolol.",
+        "confidence": "medium",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_engine:risk_level",
+          "safety_finding:dosage_check",
+          "ade_csv:dosage_check",
+          "safety_finding:drug_interaction_check",
+          "ade_csv:drug_interaction_check"
+        ]
+      },
+      "rationale": {
+        "text": "dosage_check: sumatriptan: prescribed 50.0mg vs ade.csv reference 45.0mg (1.1x) drug_interaction_check: sumatriptan and propranolol may be incompatible (similarity score: 25/100)",
+        "confidence": "medium",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_finding:dosage_check",
+          "ade_csv:dosage_check",
+          "safety_finding:drug_interaction_check",
+          "ade_csv:drug_interaction_check"
+        ]
+      },
+      "safer_alternatives": [
+        {
+          "text": "Imitrex",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Migraine"
+          ]
+        },
+        {
+          "text": "Zomig",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Migraine"
+          ]
+        },
+        {
+          "text": "Cambia",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Migraine"
+          ]
+        },
+        {
+          "text": "Nurtec ODT",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Migraine"
+          ]
+        }
+      ],
+      "monitoring_suggestions": [
+        {
+          "text": "sumatriptan: For such patients, consider periodic cardiovascular evaluation in intermittent long-term users of sumatriptan injection.",
+          "confidence": "high",
+          "source_type": "openfda",
+          "evidence_sources": [
+            "openfda:warnings:sumatriptan"
+          ]
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "text": "Verify the intended dose -- the prescribed amount exceeds the reference dose in the dataset; was a higher dose intended?",
+          "confidence": "medium",
+          "source_type": "safety_engine",
+          "evidence_sources": [
+            "safety_finding:dosage_check",
+            "ade_csv:dosage_check"
+          ]
+        },
+        {
+          "text": "Is concurrent use of the interacting drugs clinically necessary, or can one agent be substituted or separated in timing?",
+          "confidence": "medium",
+          "source_type": "safety_engine",
+          "evidence_sources": [
+            "safety_finding:drug_interaction_check",
+            "ade_csv:drug_interaction_check"
+          ]
+        }
+      ],
+      "evidence_used": [
+        "safety_engine",
+        "safety_finding",
+        "ade_csv",
+        "openfda"
+      ],
+      "source": "evidence_first_llm_summary"
+    }
+  },
+  {
+    "name": "12_levothyroxine",
+    "risk": "safe",
+    "retrieved": [
+      {
+        "patient": "Kavita Deshmukh",
+        "diagnosis": "Hypothyroidism",
+        "meds": [
+          "levothyroxine"
+        ],
+        "sim": 1.0
+      },
+      {
+        "patient": "Vikram Patel",
+        "diagnosis": "Migraine",
+        "meds": [
+          "sumatriptan",
+          "propranolol"
+        ],
+        "sim": 0.573
+      },
+      {
+        "patient": "Rohan Gupta",
+        "diagnosis": "Hypertension",
+        "meds": [
+          "lisinopril",
+          "hydrochlorothiazide",
+          "aspirin"
+        ],
+        "sim": 0.501
+      },
+      {
+        "patient": "Ananya Iyer",
+        "diagnosis": "Hyperlipidemia",
+        "meds": [
+          "atorvastatin"
+        ],
+        "sim": 0.5
+      },
+      {
+        "patient": "Meera Nair",
+        "diagnosis": "Iron Deficiency Anemia",
+        "meds": [
+          "ferrous sulfate",
+          "vitamin c"
+        ],
+        "sim": 0.495
+      }
+    ],
+    "rec": {
+      "risk_summary": {
+        "text": "The prescribed dosage of 50.0mg is higher than the reference dosage of 40.0mg, indicating a 1.2 times increase. However, the overall risk level is considered safe.",
+        "confidence": "medium",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_engine:risk_level",
+          "safety_finding:dosage_check",
+          "ade_csv:dosage_check"
+        ]
+      },
+      "rationale": {
+        "text": "dosage_check: levothyroxine: prescribed 50.0mg vs ade.csv reference 40.0mg (1.2x)",
+        "confidence": "medium",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_finding:dosage_check",
+          "ade_csv:dosage_check"
+        ]
+      },
+      "safer_alternatives": [
+        {
+          "text": "Synthroid",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Hypothyroidism"
+          ]
+        },
+        {
+          "text": "Armour Thyroid",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Hypothyroidism"
+          ]
+        },
+        {
+          "text": "Levoxyl",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Hypothyroidism"
+          ]
+        },
+        {
+          "text": "Cytomel",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Hypothyroidism"
+          ]
+        }
+      ],
+      "monitoring_suggestions": [
+        {
+          "text": "levothyroxine: 5 WARNINGS AND PRECAUTIONS Serious risks related to overtreatment or undertreatment with levothyroxine sodium tablets: Titrate the dose of levothyroxine sodium carefully and monitor response to titration.",
+          "confidence": "high",
+          "source_type": "openfda",
+          "evidence_sources": [
+            "openfda:warnings:levothyroxine"
+          ]
+        },
+        {
+          "text": "levothyroxine: Carefully monitor glycemic control after starting, changing, or discontinuing thyroid hormone therapy.",
+          "confidence": "high",
+          "source_type": "openfda",
+          "evidence_sources": [
+            "openfda:warnings:levothyroxine"
+          ]
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "text": "Verify the intended dose -- the prescribed amount exceeds the reference dose in the dataset; was a higher dose intended?",
+          "confidence": "medium",
+          "source_type": "safety_engine",
+          "evidence_sources": [
+            "safety_finding:dosage_check",
+            "ade_csv:dosage_check"
+          ]
+        }
+      ],
+      "evidence_used": [
+        "safety_engine",
+        "safety_finding",
+        "ade_csv",
+        "openfda"
+      ],
+      "source": "evidence_first_llm_summary"
+    }
+  },
+  {
+    "name": "13_omeprazole",
+    "risk": "safe",
+    "retrieved": [
+      {
+        "patient": "Ananya Iyer",
+        "diagnosis": "Hyperlipidemia",
+        "meds": [
+          "atorvastatin"
+        ],
+        "sim": 0.503
+      },
+      {
+        "patient": "Priya Sharma",
+        "diagnosis": "Type 2 Diabetes",
+        "meds": [
+          "metformin",
+          "glimepiride"
+        ],
+        "sim": 0.495
+      },
+      {
+        "patient": "Manasvi Sharma",
+        "diagnosis": "Essential Hypertension",
+        "meds": [
+          "Amlodipine"
+        ],
+        "sim": 0.493
+      },
+      {
+        "patient": "Rohan Gupta",
+        "diagnosis": "Hypertension",
+        "meds": [
+          "lisinopril",
+          "hydrochlorothiazide",
+          "aspirin"
+        ],
+        "sim": 0.477
+      },
+      {
+        "patient": "Vikram Patel",
+        "diagnosis": "Migraine",
+        "meds": [
+          "sumatriptan",
+          "propranolol"
+        ],
+        "sim": 0.472
+      }
+    ],
+    "rec": {
+      "risk_summary": {
+        "text": "There are no safety concerns identified, and standard clinical judgment should be applied.",
+        "confidence": "medium",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_engine:all_checks_passed"
+        ]
+      },
+      "rationale": {
+        "text": "No safety concerns were identified by the rule-based checks; standard clinical judgment applies.",
+        "confidence": "medium",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_engine:all_checks_passed"
+        ]
+      },
+      "safer_alternatives": [],
+      "monitoring_suggestions": [],
+      "follow_up_questions": [],
+      "evidence_used": [
+        "safety_engine"
+      ],
+      "source": "evidence_first_llm_summary"
+    }
+  },
+  {
+    "name": "14_gabapentin",
+    "risk": "safe",
+    "retrieved": [
+      {
+        "patient": "Ananya Iyer",
+        "diagnosis": "Hyperlipidemia",
+        "meds": [
+          "atorvastatin"
+        ],
+        "sim": 0.47
+      },
+      {
+        "patient": "Vikram Patel",
+        "diagnosis": "Migraine",
+        "meds": [
+          "sumatriptan",
+          "propranolol"
+        ],
+        "sim": 0.459
+      },
+      {
+        "patient": "pAHI MAHI",
+        "diagnosis": "acne",
+        "meds": [
+          "doxycycline",
+          "spironolactone"
+        ],
+        "sim": 0.451
+      },
+      {
+        "patient": "Rohan Gupta",
+        "diagnosis": "Hypertension",
+        "meds": [
+          "lisinopril",
+          "hydrochlorothiazide",
+          "aspirin"
+        ],
+        "sim": 0.449
+      },
+      {
+        "patient": "Kavita Deshmukh",
+        "diagnosis": "Hypothyroidism",
+        "meds": [
+          "levothyroxine"
+        ],
+        "sim": 0.439
+      }
+    ],
+    "rec": {
+      "risk_summary": {
+        "text": "The prescribed dosage of 300.0 mg of gabapentin is significantly higher than the reference dosage of 94.0 mg, being 3.2 times greater. Additionally, the frequency of administration is 3 times a day, which exceeds the reference frequency of 2 times a day by 1.5 times.",
+        "confidence": "medium",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_engine:risk_level",
+          "safety_finding:dosage_check",
+          "ade_csv:dosage_check",
+          "safety_finding:frequency_check",
+          "ade_csv:frequency_check"
+        ]
+      },
+      "rationale": {
+        "text": "dosage_check: gabapentin: prescribed 300.0mg vs ade.csv reference 94.0mg (3.2x) frequency_check: gabapentin: 3x/day vs ade.csv reference 2x/day (1.5x)",
+        "confidence": "medium",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_finding:dosage_check",
+          "ade_csv:dosage_check",
+          "safety_finding:frequency_check",
+          "ade_csv:frequency_check"
+        ]
+      },
+      "safer_alternatives": [
+        {
+          "text": "Xanax",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Anxiety"
+          ]
+        },
+        {
+          "text": "clonazepam",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Anxiety"
+          ]
+        },
+        {
+          "text": "alprazolam",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Anxiety"
+          ]
+        },
+        {
+          "text": "lorazepam",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Anxiety"
+          ]
+        }
+      ],
+      "monitoring_suggestions": [],
+      "follow_up_questions": [
+        {
+          "text": "Verify the intended dose -- the prescribed amount exceeds the reference dose in the dataset; was a higher dose intended?",
+          "confidence": "medium",
+          "source_type": "safety_engine",
+          "evidence_sources": [
+            "safety_finding:dosage_check",
+            "ade_csv:dosage_check"
+          ]
+        },
+        {
+          "text": "Verify the intended dosing frequency against the prescribed schedule.",
+          "confidence": "medium",
+          "source_type": "safety_engine",
+          "evidence_sources": [
+            "safety_finding:frequency_check",
+            "ade_csv:frequency_check"
+          ]
+        }
+      ],
+      "evidence_used": [
+        "safety_engine",
+        "safety_finding",
+        "ade_csv"
+      ],
+      "source": "evidence_first_llm_summary"
+    }
+  },
+  {
+    "name": "15_sulfa_allergy",
+    "risk": "high",
+    "retrieved": [
+      {
+        "patient": "Priya Sharma",
+        "diagnosis": "Type 2 Diabetes",
+        "meds": [
+          "metformin",
+          "glimepiride"
+        ],
+        "sim": 0.588
+      },
+      {
+        "patient": "Aditya Joshi",
+        "diagnosis": "Upper Respiratory Infection",
+        "meds": [
+          "amoxicillin",
+          "cetirizine"
+        ],
+        "sim": 0.578
+      },
+      {
+        "patient": "pAHI MAHI",
+        "diagnosis": "acne",
+        "meds": [
+          "doxycycline",
+          "spironolactone"
+        ],
+        "sim": 0.522
+      },
+      {
+        "patient": "Ananya Iyer",
+        "diagnosis": "Hyperlipidemia",
+        "meds": [
+          "atorvastatin"
+        ],
+        "sim": 0.502
+      },
+      {
+        "patient": "Sneha Reddy",
+        "diagnosis": "Asthma",
+        "meds": [
+          "salbutamol",
+          "budesonide"
+        ],
+        "sim": 0.481
+      }
+    ],
+    "rec": {
+      "risk_summary": {
+        "text": "There is a high risk due to the patient's allergy to sulfa, as sulfamethoxazole belongs to the same drug class and may cause a cross-reactivity reaction.",
+        "confidence": "high",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_engine:risk_level",
+          "safety_finding:allergy_check",
+          "openfda:allergy_check"
+        ]
+      },
+      "rationale": {
+        "text": "allergy_check: sulfamethoxazole: patient allergic to sulfa \u2014 sulfamethoxazole belongs to same drug class (cross-reactivity risk)",
+        "confidence": "high",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_finding:allergy_check",
+          "openfda:allergy_check"
+        ]
+      },
+      "safer_alternatives": [],
+      "monitoring_suggestions": [],
+      "follow_up_questions": [
+        {
+          "text": "Confirm the nature and severity of the documented allergy before dispensing -- is it a true hypersensitivity?",
+          "confidence": "high",
+          "source_type": "safety_engine",
+          "evidence_sources": [
+            "safety_finding:allergy_check",
+            "openfda:allergy_check"
+          ]
+        }
+      ],
+      "evidence_used": [
+        "safety_engine",
+        "safety_finding",
+        "openfda"
+      ],
+      "source": "evidence_first_llm_summary"
+    }
+  },
+  {
+    "name": "16_pregnant_metformin",
+    "risk": "high",
+    "retrieved": [
+      {
+        "patient": "Priya Sharma",
+        "diagnosis": "Type 2 Diabetes",
+        "meds": [
+          "metformin",
+          "glimepiride"
+        ],
+        "sim": 0.766
+      },
+      {
+        "patient": "Ananya Iyer",
+        "diagnosis": "Hyperlipidemia",
+        "meds": [
+          "atorvastatin"
+        ],
+        "sim": 0.512
+      },
+      {
+        "patient": "Meera Nair",
+        "diagnosis": "Iron Deficiency Anemia",
+        "meds": [
+          "ferrous sulfate",
+          "vitamin c"
+        ],
+        "sim": 0.458
+      },
+      {
+        "patient": "Aditya Joshi",
+        "diagnosis": "Upper Respiratory Infection",
+        "meds": [
+          "amoxicillin",
+          "cetirizine"
+        ],
+        "sim": 0.454
+      },
+      {
+        "patient": "Arjun Mehta",
+        "diagnosis": "Acne Vulgaris",
+        "meds": [
+          "doxycycline",
+          "adapalene"
+        ],
+        "sim": 0.446
+      }
+    ],
+    "rec": {
+      "risk_summary": {
+        "text": "There are significant safety concerns with this prescription. Metformin is not recommended for female patients, the prescribed dosage is much higher than the recommended amount, and it is contraindicated in pregnancy.",
+        "confidence": "high",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_engine:risk_level",
+          "safety_finding:sex_check",
+          "ade_csv:sex_check",
+          "safety_finding:dosage_check",
+          "ade_csv:dosage_check",
+          "safety_finding:pregnancy_check",
+          "openfda:pregnancy_check"
+        ]
+      },
+      "rationale": {
+        "text": "sex_check: metformin not recommended for female patients dosage_check: metformin: prescribed 500.0mg vs ade.csv reference 54.0mg (9.3x) pregnancy_check: metformin: CONTRAINDICATED in pregnancy (OpenFDA: pregnancy Category X or equivalent)",
+        "confidence": "high",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_finding:sex_check",
+          "ade_csv:sex_check",
+          "safety_finding:dosage_check",
+          "ade_csv:dosage_check",
+          "safety_finding:pregnancy_check",
+          "openfda:pregnancy_check"
+        ]
+      },
+      "safer_alternatives": [
+        {
+          "text": "glimepiride",
+          "confidence": "medium",
+          "source_type": "faiss",
+          "evidence_sources": [
+            "faiss:similar_case:Priya Sharma:Type 2 Diabetes"
+          ]
+        },
+        {
+          "text": "Farxiga",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Diabetes (Type 2)"
+          ]
+        },
+        {
+          "text": "Trulicity",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Diabetes (Type 2)"
+          ]
+        },
+        {
+          "text": "Rybelsus",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Diabetes (Type 2)"
+          ]
+        },
+        {
+          "text": "dapagliflozin",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Diabetes (Type 2)"
+          ]
+        }
+      ],
+      "monitoring_suggestions": [
+        {
+          "text": "metformin: Thereafter, glycosylated hemoglobin should be measured at intervals of approximately 3 months.",
+          "confidence": "high",
+          "source_type": "openfda",
+          "evidence_sources": [
+            "openfda:warnings:metformin"
+          ]
+        },
+        {
+          "text": "metformin: Recommendations for Use in Renal Impairment Assess renal function prior to initiation of metformin hydrochloride extended-release tablets and periodically thereafter.",
+          "confidence": "high",
+          "source_type": "openfda",
+          "evidence_sources": [
+            "openfda:warnings:metformin"
+          ]
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "text": "Confirm the drug is appropriate for the patient's sex.",
+          "confidence": "medium",
+          "source_type": "safety_engine",
+          "evidence_sources": [
+            "safety_finding:sex_check",
+            "ade_csv:sex_check"
+          ]
+        },
+        {
+          "text": "Verify the intended dose -- the prescribed amount exceeds the reference dose in the dataset; was a higher dose intended?",
+          "confidence": "medium",
+          "source_type": "safety_engine",
+          "evidence_sources": [
+            "safety_finding:dosage_check",
+            "ade_csv:dosage_check"
+          ]
+        },
+        {
+          "text": "Confirm pregnancy status and gestational age; review whether a pregnancy-safe alternative is appropriate.",
+          "confidence": "high",
+          "source_type": "safety_engine",
+          "evidence_sources": [
+            "safety_finding:pregnancy_check",
+            "openfda:pregnancy_check"
+          ]
+        }
+      ],
+      "evidence_used": [
+        "safety_engine",
+        "safety_finding",
+        "ade_csv",
+        "openfda",
+        "faiss"
+      ],
+      "source": "evidence_first_llm_summary"
+    }
+  },
+  {
+    "name": "17_elderly_polypharm",
+    "risk": "high",
+    "retrieved": [
+      {
+        "patient": "Rohan Gupta",
+        "diagnosis": "Hypertension",
+        "meds": [
+          "lisinopril",
+          "hydrochlorothiazide",
+          "aspirin"
+        ],
+        "sim": 0.802
+      },
+      {
+        "patient": "Rajesh Kumar",
+        "diagnosis": "Hypertension",
+        "meds": [
+          "amlodipine",
+          "losartan"
+        ],
+        "sim": 0.748
+      },
+      {
+        "patient": "Manasvi Sharma",
+        "diagnosis": "Essential Hypertension",
+        "meds": [
+          "Amlodipine"
+        ],
+        "sim": 0.721
+      },
+      {
+        "patient": "Ananya Iyer",
+        "diagnosis": "Hyperlipidemia",
+        "meds": [
+          "atorvastatin"
+        ],
+        "sim": 0.693
+      },
+      {
+        "patient": "Priya Sharma",
+        "diagnosis": "Type 2 Diabetes",
+        "meds": [
+          "metformin",
+          "glimepiride"
+        ],
+        "sim": 0.577
+      }
+    ],
+    "rec": {
+      "risk_summary": {
+        "text": "There are significant concerns regarding the safety of the prescribed medications for an individual aged 75, as none of the medications are recommended for this age group. Additionally, the prescribed dosage of metformin is much higher than the recommended amount, and there are potential incompatibilities between all three medications.",
+        "confidence": "medium",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_engine:risk_level",
+          "safety_finding:age_check",
+          "ade_csv:age_check",
+          "safety_finding:dosage_check",
+          "ade_csv:dosage_check",
+          "safety_finding:drug_interaction_check",
+          "ade_csv:drug_interaction_check"
+        ]
+      },
+      "rationale": {
+        "text": "age_check: lisinopril not recommended for age 75 (range: 5-55); metformin not recommended for age 75 (range: 2-70); atorvastatin not recommended for age 75 (range: 8-65) dosage_check: metformin: prescribed 500.0mg vs ade.csv reference 54.0mg (9.3x) drug_interaction_check: lisinopril and metformin may be incompatible (similarity score: 25/100); lisinopril and atorvastatin may be incompatible (similarity score: 10/100); metformin and atorvastatin may be incompatible (similarity score: 10/100)",
+        "confidence": "medium",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_finding:age_check",
+          "ade_csv:age_check",
+          "safety_finding:dosage_check",
+          "ade_csv:dosage_check",
+          "safety_finding:drug_interaction_check",
+          "ade_csv:drug_interaction_check"
+        ]
+      },
+      "safer_alternatives": [
+        {
+          "text": "hydrochlorothiazide",
+          "confidence": "medium",
+          "source_type": "faiss",
+          "evidence_sources": [
+            "faiss:similar_case:Rohan Gupta:Hypertension"
+          ]
+        },
+        {
+          "text": "losartan",
+          "confidence": "medium",
+          "source_type": "faiss",
+          "evidence_sources": [
+            "faiss:similar_case:Rajesh Kumar:Hypertension"
+          ]
+        },
+        {
+          "text": "Benicar",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Hypertension"
+          ]
+        },
+        {
+          "text": "furosemide",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Hypertension"
+          ]
+        },
+        {
+          "text": "Cozaar",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Hypertension"
+          ]
+        },
+        {
+          "text": "Bystolic",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Hypertension"
+          ]
+        }
+      ],
+      "monitoring_suggestions": [
+        {
+          "text": "lisinopril: 5.3 Impaired Renal Function Monitor renal function periodically in patients treated with lisinopril.",
+          "confidence": "high",
+          "source_type": "openfda",
+          "evidence_sources": [
+            "openfda:warnings:lisinopril"
+          ]
+        },
+        {
+          "text": "metformin: Thereafter, glycosylated hemoglobin should be measured at intervals of approximately 3 months.",
+          "confidence": "high",
+          "source_type": "openfda",
+          "evidence_sources": [
+            "openfda:warnings:metformin"
+          ]
+        },
+        {
+          "text": "metformin: Recommendations for Use in Renal Impairment Assess renal function prior to initiation of metformin hydrochloride extended-release tablets and periodically thereafter.",
+          "confidence": "high",
+          "source_type": "openfda",
+          "evidence_sources": [
+            "openfda:warnings:metformin"
+          ]
+        },
+        {
+          "text": "Watch for fatigue in atorvastatin therapy (among the most-reported adverse events in OpenFDA FAERS).",
+          "confidence": "high",
+          "source_type": "openfda",
+          "evidence_sources": [
+            "openfda:adverse_events:atorvastatin:fatigue"
+          ]
+        },
+        {
+          "text": "Watch for drug ineffective in atorvastatin therapy (among the most-reported adverse events in OpenFDA FAERS).",
+          "confidence": "high",
+          "source_type": "openfda",
+          "evidence_sources": [
+            "openfda:adverse_events:atorvastatin:drug ineffective"
+          ]
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "text": "Confirm the drug is appropriate for the patient's age.",
+          "confidence": "medium",
+          "source_type": "safety_engine",
+          "evidence_sources": [
+            "safety_finding:age_check",
+            "ade_csv:age_check"
+          ]
+        },
+        {
+          "text": "Verify the intended dose -- the prescribed amount exceeds the reference dose in the dataset; was a higher dose intended?",
+          "confidence": "medium",
+          "source_type": "safety_engine",
+          "evidence_sources": [
+            "safety_finding:dosage_check",
+            "ade_csv:dosage_check"
+          ]
+        },
+        {
+          "text": "Is concurrent use of the interacting drugs clinically necessary, or can one agent be substituted or separated in timing?",
+          "confidence": "medium",
+          "source_type": "safety_engine",
+          "evidence_sources": [
+            "safety_finding:drug_interaction_check",
+            "ade_csv:drug_interaction_check"
+          ]
+        }
+      ],
+      "evidence_used": [
+        "safety_engine",
+        "safety_finding",
+        "ade_csv",
+        "openfda",
+        "faiss"
+      ],
+      "source": "evidence_first_llm_summary"
+    }
+  },
+  {
+    "name": "18_cetirizine",
+    "risk": "safe",
+    "retrieved": [
+      {
+        "patient": "Aditya Joshi",
+        "diagnosis": "Upper Respiratory Infection",
+        "meds": [
+          "amoxicillin",
+          "cetirizine"
+        ],
+        "sim": 0.705
+      },
+      {
+        "patient": "Sneha Reddy",
+        "diagnosis": "Asthma",
+        "meds": [
+          "salbutamol",
+          "budesonide"
+        ],
+        "sim": 0.59
+      },
+      {
+        "patient": "pAHI MAHI",
+        "diagnosis": "acne",
+        "meds": [
+          "doxycycline",
+          "spironolactone"
+        ],
+        "sim": 0.575
+      },
+      {
+        "patient": "Arjun Mehta",
+        "diagnosis": "Acne Vulgaris",
+        "meds": [
+          "doxycycline",
+          "adapalene"
+        ],
+        "sim": 0.526
+      },
+      {
+        "patient": "Priya Sharma",
+        "diagnosis": "Type 2 Diabetes",
+        "meds": [
+          "metformin",
+          "glimepiride"
+        ],
+        "sim": 0.472
+      }
+    ],
+    "rec": {
+      "risk_summary": {
+        "text": "There are no safety concerns identified with this prescription, and standard clinical judgment should be applied.",
+        "confidence": "medium",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_engine:all_checks_passed"
+        ]
+      },
+      "rationale": {
+        "text": "No safety concerns were identified by the rule-based checks; standard clinical judgment applies.",
+        "confidence": "medium",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_engine:all_checks_passed"
+        ]
+      },
+      "safer_alternatives": [],
+      "monitoring_suggestions": [],
+      "follow_up_questions": [],
+      "evidence_used": [
+        "safety_engine"
+      ],
+      "source": "evidence_first_llm_summary"
+    }
+  },
+  {
+    "name": "19_aspirin_ibu_allergy",
+    "risk": "high",
+    "retrieved": [
+      {
+        "patient": "Rohan Gupta",
+        "diagnosis": "Hypertension",
+        "meds": [
+          "lisinopril",
+          "hydrochlorothiazide",
+          "aspirin"
+        ],
+        "sim": 0.718
+      },
+      {
+        "patient": "Sneha Reddy",
+        "diagnosis": "Asthma",
+        "meds": [
+          "salbutamol",
+          "budesonide"
+        ],
+        "sim": 0.636
+      },
+      {
+        "patient": "Ananya Iyer",
+        "diagnosis": "Hyperlipidemia",
+        "meds": [
+          "atorvastatin"
+        ],
+        "sim": 0.629
+      },
+      {
+        "patient": "Manasvi Sharma",
+        "diagnosis": "Essential Hypertension",
+        "meds": [
+          "Amlodipine"
+        ],
+        "sim": 0.575
+      },
+      {
+        "patient": "Vikram Patel",
+        "diagnosis": "Migraine",
+        "meds": [
+          "sumatriptan",
+          "propranolol"
+        ],
+        "sim": 0.533
+      }
+    ],
+    "rec": {
+      "risk_summary": {
+        "text": "The prescribed dosage of aspirin is higher than the recommended reference dose. Additionally, the patient has an allergy to ibuprofen, which is mentioned in the warnings for aspirin.",
+        "confidence": "high",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_engine:risk_level",
+          "safety_finding:dosage_check",
+          "ade_csv:dosage_check",
+          "safety_finding:allergy_check",
+          "openfda:allergy_check"
+        ]
+      },
+      "rationale": {
+        "text": "dosage_check: aspirin: prescribed 75.0mg vs ade.csv reference 68.0mg (1.1x) allergy_check: aspirin: OpenFDA warnings mentions 'ibuprofen' \u2014 patient has ibuprofen allergy",
+        "confidence": "high",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_finding:dosage_check",
+          "ade_csv:dosage_check",
+          "safety_finding:allergy_check",
+          "openfda:allergy_check"
+        ]
+      },
+      "safer_alternatives": [
+        {
+          "text": "nitroglycerin",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Angina"
+          ]
+        },
+        {
+          "text": "Ranexa",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Angina"
+          ]
+        },
+        {
+          "text": "metoprolol",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Angina"
+          ]
+        },
+        {
+          "text": "isosorbide mononitrate",
+          "confidence": "medium",
+          "source_type": "ade_csv",
+          "evidence_sources": [
+            "ade_csv:medical_condition:Angina"
+          ]
+        }
+      ],
+      "monitoring_suggestions": [
+        {
+          "text": "Watch for fatigue in aspirin therapy (among the most-reported adverse events in OpenFDA FAERS).",
+          "confidence": "high",
+          "source_type": "openfda",
+          "evidence_sources": [
+            "openfda:adverse_events:aspirin:fatigue"
+          ]
+        },
+        {
+          "text": "Watch for nausea in aspirin therapy (among the most-reported adverse events in OpenFDA FAERS).",
+          "confidence": "high",
+          "source_type": "openfda",
+          "evidence_sources": [
+            "openfda:adverse_events:aspirin:nausea"
+          ]
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "text": "Verify the intended dose -- the prescribed amount exceeds the reference dose in the dataset; was a higher dose intended?",
+          "confidence": "medium",
+          "source_type": "safety_engine",
+          "evidence_sources": [
+            "safety_finding:dosage_check",
+            "ade_csv:dosage_check"
+          ]
+        },
+        {
+          "text": "Confirm the nature and severity of the documented allergy before dispensing -- is it a true hypersensitivity?",
+          "confidence": "high",
+          "source_type": "safety_engine",
+          "evidence_sources": [
+            "safety_finding:allergy_check",
+            "openfda:allergy_check"
+          ]
+        }
+      ],
+      "evidence_used": [
+        "safety_engine",
+        "safety_finding",
+        "ade_csv",
+        "openfda"
+      ],
+      "source": "evidence_first_llm_summary"
+    }
+  },
+  {
+    "name": "20_ferrous_vitc",
+    "risk": "safe",
+    "retrieved": [
+      {
+        "patient": "Meera Nair",
+        "diagnosis": "Iron Deficiency Anemia",
+        "meds": [
+          "ferrous sulfate",
+          "vitamin c"
+        ],
+        "sim": 0.954
+      },
+      {
+        "patient": "Ananya Iyer",
+        "diagnosis": "Hyperlipidemia",
+        "meds": [
+          "atorvastatin"
+        ],
+        "sim": 0.552
+      },
+      {
+        "patient": "Rohan Gupta",
+        "diagnosis": "Hypertension",
+        "meds": [
+          "lisinopril",
+          "hydrochlorothiazide",
+          "aspirin"
+        ],
+        "sim": 0.527
+      },
+      {
+        "patient": "pAHI MAHI",
+        "diagnosis": "acne",
+        "meds": [
+          "doxycycline",
+          "spironolactone"
+        ],
+        "sim": 0.526
+      },
+      {
+        "patient": "Kavita Deshmukh",
+        "diagnosis": "Hypothyroidism",
+        "meds": [
+          "levothyroxine"
+        ],
+        "sim": 0.49
+      }
+    ],
+    "rec": {
+      "risk_summary": {
+        "text": "There are no safety concerns identified, and standard clinical judgment should be applied.",
+        "confidence": "medium",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_engine:all_checks_passed"
+        ]
+      },
+      "rationale": {
+        "text": "No safety concerns were identified by the rule-based checks; standard clinical judgment applies.",
+        "confidence": "medium",
+        "source_type": "safety_engine",
+        "evidence_sources": [
+          "safety_engine:all_checks_passed"
+        ]
+      },
+      "safer_alternatives": [],
+      "monitoring_suggestions": [],
+      "follow_up_questions": [],
+      "evidence_used": [
+        "safety_engine"
+      ],
+      "source": "evidence_first_llm_summary"
+    }
+  }
+]
