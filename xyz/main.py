@@ -135,6 +135,7 @@ async def check_prescription_v2(request: PrescriptionRequest):
             "dosage": request.dosage,
             "frequency": request.frequency,
             "pregnancy_category": request.pregnancy_category,
+            "pregnant": request.pregnancy_category == 1,
         }
 
         result = run_safety_assessment(prescription_dict)
@@ -190,7 +191,8 @@ async def full_analysis(file: UploadFile = File(...)):
         file_bytes = await file.read()
         ocr_result = await ocr_service.extract_prescription(file_bytes, file.content_type)
 
-        prescription_data = ocr_result["json_output"]
+        prescription_data = dict(ocr_result["json_output"])
+        prescription_data.setdefault("pregnant", prescription_data.get("pregnancy_category") == 1)
 
         safety_result = run_safety_assessment(prescription_data)
 
