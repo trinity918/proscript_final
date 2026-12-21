@@ -6,7 +6,7 @@ Originally developed for a healthcare hackathon, Proscript leverages OCR and rul
 
 ## 🎥 Demo Video
 
-[Watch Demo](https://drive.google.com/file/d/1WYnwzPhH19O_lpXpSNja_RYNB4VyQk17/view?usp=sharing)
+[Watch Demo](https://drive.google.com/file/d/1n4mCtjODZFh08ghiahxJgHIW2q7YqTQx/view)
 
 ---
 
