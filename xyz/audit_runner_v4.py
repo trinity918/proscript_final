@@ -12,7 +12,6 @@ from dotenv import load_dotenv
 load_dotenv()
 
 import sys, io, json, traceback
-sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8")
 
 import services.embeddings as emb
 from services.safety import run_safety_assessment
@@ -98,6 +97,7 @@ def report(label, conf, src, total):
 
 
 if __name__ == "__main__":
+    sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8")
     loaded = emb.load_saved_index()
     print("FAISS index loaded:", loaded, "| status:", emb.get_status())
     if not loaded:
